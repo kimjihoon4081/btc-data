@@ -1,34 +1,34 @@
 {
  "schema": "btc-perp-snapshot/2",
  "collector_version": "1.6",
- "generated_at_kst": "2026-11-29 22:01:08",
- "generated_at_utc": "2026-11-29T13:01:08Z",
- "generated_at_ms": 1795957268822,
- "fetch_started_kst": "2026-11-29 22:01:05",
- "fetch_duration_ms": 3180,
+ "generated_at_kst": "2026-11-29 23:01:08",
+ "generated_at_utc": "2026-11-29T14:01:08Z",
+ "generated_at_ms": 1795960868736,
+ "fetch_started_kst": "2026-11-29 23:01:05",
+ "fetch_duration_ms": 3410,
  "status": "ok",
  "exchanges_ok": ["binance", "bybit", "okx"],
  "error_count": 0,
  "core_error_count": 0,
  "digest": {
   "price": {
-   "binance_last": 58958.1,
-   "last_time_kst": "2026-11-29 22:01:02",
-   "last_index_gap_pct": -0.0415,
-   "change_24h_pct": -0.383,
-   "range_24h": [58200.1, 59682.5],
+   "binance_last": 59623.5,
+   "last_time_kst": "2026-11-29 23:01:01",
+   "last_index_gap_pct": -0.0439,
+   "change_24h_pct": 0.928,
+   "range_24h": [58200.1, 60088.9],
    "range_7d": [57256.5, 64572.8]
   },
   "timeframes": {
-   "5m": {"trend": "상승", "close": 58936.1, "ema20": 58867.5, "ema50": 58856.1, "ema200": 59087.9, "rsi": 54.7, "adx": 25.2, "vol_x": 0.34, "atr": 130.9, "atr_pct": 0.222},
-   "15m": {"trend": "혼조", "close": 58936.1, "ema20": 58876.2, "ema50": 59040.3, "ema200": 59535.1, "rsi": 50.6, "adx": 27.7, "vol_x": 0.44, "atr": 215.6, "atr_pct": 0.366},
-   "1h": {"trend": "하락", "close": 58936.1, "ema20": 59165.3, "ema50": 59545.2, "ema200": 60175.9, "rsi": 42.7, "adx": 32.7, "vol_x": 1.89, "atr": 368.4, "atr_pct": 0.625},
+   "5m": {"trend": "상승", "close": 59651.0, "ema20": 59297.8, "ema50": 59078.5, "ema200": 59124.8, "rsi": 65.9, "adx": 31.2, "vol_x": 0.34, "atr": 200.8, "atr_pct": 0.337},
+   "15m": {"trend": "혼조", "close": 59651.0, "ema20": 59077.9, "ema50": 59104.3, "ema200": 59531.2, "rsi": 64.5, "adx": 28.1, "vol_x": 1.16, "atr": 304.0, "atr_pct": 0.51},
+   "1h": {"trend": "혼조", "close": 59651.0, "ema20": 59211.6, "ema50": 59549.3, "ema200": 60158.6, "rsi": 56.4, "adx": 31.3, "vol_x": 5.77, "atr": 431.8, "atr_pct": 0.724},
    "4h": {"trend": "하락", "close": 59071.6, "ema20": 59806.7, "ema50": 60664.6, "ema200": 69202.2, "rsi": 39.1, "adx": 19.8, "vol_x": 1.8, "atr": 881.4, "atr_pct": 1.492},
    "1d": {"trend": "하락", "close": 59340.8, "ema20": 64367.8, "ema50": 70614.0, "ema200": 72145.6, "rsi": 25.6, "adx": 50.2, "vol_x": 0.41, "atr": 2900.4, "atr_pct": 4.888},
    "1w": {"trend": "하락", "close": 61236.9, "ema20": 74202.4, "ema50": 77493.7, "ema200": null, "rsi": 35.4, "adx": 24.6, "vol_x": 1.84, "atr": 7033.5, "atr_pct": 11.486}
   },
   "regime": {
-   "단타": {"label": "추세장", "adx14_1h": 32.7, "trend_1h": "하락", "rule": "1h ADX14 ≥ 25 이고 1h 추세 상승/하락이면 추세장, 아니면 횡보장"}
+   "단타": {"label": "횡보장", "adx14_1h": 31.3, "trend_1h": "혼조", "rule": "1h ADX14 ≥ 25 이고 1h 추세 상승/하락이면 추세장, 아니면 횡보장"}
   },
   "table": {
    "단타": {
@@ -37,13 +37,13 @@
      "구조": [
       {
        "d": 0,
-       "t": "혼조 · 200선 아래",
-       "detail": {"close": 58936.1, "ema20": 58876.2, "ema50": 59040.3, "ema200": 59535.1}
+       "t": "혼조 · 200선 위",
+       "detail": {"close": 59651.0, "ema20": 59077.9, "ema50": 59104.3, "ema200": 59531.2}
       },
       {
-       "d": -1,
-       "t": "하락 · 완전 역배열",
-       "detail": {"close": 58936.1, "ema20": 59165.3, "ema50": 59545.2, "ema200": 60175.9}
+       "d": 0,
+       "t": "혼조 · 200선 아래",
+       "detail": {"close": 59651.0, "ema20": 59211.6, "ema50": 59549.3, "ema200": 60158.6}
       },
       {
        "d": -1,
@@ -54,20 +54,20 @@
      "가격+OI": [
       {
        "d": 0,
-       "t": "가격↓·OI→",
+       "t": "가격↑·OI↓",
        "detail": {
         "window": "1시간",
-        "price_pct": -0.18,
-        "oi_pct": {"binance": 0.32, "bybit": -0.64, "okx": 0.07}
+        "price_pct": 1.27,
+        "oi_pct": {"binance": -1.75, "bybit": -0.5, "okx": -2.36}
        }
       },
       {
-       "d": 1,
-       "t": "가격↑·OI↑",
+       "d": 0,
+       "t": "가격↑·OI↓",
        "detail": {
         "window": "4시간",
-        "price_pct": 0.31,
-        "oi_pct": {"binance": 1.19, "bybit": -0.09, "okx": 1.43}
+        "price_pct": 1.83,
+        "oi_pct": {"binance": -1.67, "bybit": -1.03, "okx": -1.42}
        }
       },
       {
@@ -76,20 +76,20 @@
        "detail": {
         "window": "16시간",
         "price_pct": -0.42,
-        "oi_pct": {"binance": 2.35, "bybit": 2.24, "okx": 2.14}
+        "oi_pct": {"binance": 2.35, "bybit": 2.24, "okx": 2.02}
        }
       }
      ],
      "흐름": [
       {
-       "d": -1,
-       "t": "매도 우위",
-       "detail": {"window": "1시간", "futures": 0.4583, "spot": 0.4064}
+       "d": 0,
+       "t": "중립",
+       "detail": {"window": "1시간", "futures": 0.518, "spot": 0.4943}
       },
       {
        "d": 0,
        "t": "중립",
-       "detail": {"window": "4시간", "futures": 0.4949, "spot": 0.5165}
+       "detail": {"window": "4시간", "futures": 0.508, "spot": 0.4981}
       },
       {
        "d": 0,
@@ -100,13 +100,13 @@
      "거래량": [
       {
        "d": 0,
-       "t": "0.4배",
-       "detail": {"ratio": 0.44, "candle": "2026-11-29 21:45"}
+       "t": "1.2배",
+       "detail": {"ratio": 1.16, "candle": "2026-11-29 22:45"}
       },
       {
-       "d": 0,
-       "t": "1.9배",
-       "detail": {"ratio": 1.89, "candle": "2026-11-29 21:00"}
+       "d": 1,
+       "t": "5.8배·상승봉",
+       "detail": {"ratio": 5.77, "candle": "2026-11-29 22:00", "candle_delta_btc": 858.425}
       },
       {
        "d": 0,
@@ -115,24 +115,24 @@
       }
      ],
      "CVD 다이버전스": [
-      {"d": 0, "t": "없음"},
       {
-       "d": 1,
-       "t": "저점 미확인",
-       "detail": {"new_low": 58200.1, "prev_low": 58900.3, "cvd_new_min": -516.0, "cvd_prev_min": -582.0, "at": "2026-11-29 19:00"}
+       "d": -1,
+       "t": "고점 미확인",
+       "detail": {"new_high": 60088.9, "prev_high": 59348.1, "cvd_new_max": -594.0, "cvd_prev_max": 86.0, "at": "2026-11-29 22:30"}
       },
+      {"d": 0, "t": "없음"},
       {"d": 0, "t": "없음"}
      ],
      "셋업": [
       {
-       "d": 0,
-       "t": "없음",
-       "detail": {"volume_ratio": 0.98, "oi_pct": 0.23, "candle": "2026-11-29 21:30"}
+       "d": 1,
+       "t": "롱 셋업",
+       "detail": {"volume_ratio": 2.29, "price_pct": -0.4, "oi_pct": -0.3, "candle": "2026-11-29 22:30"}
       },
       {
-       "d": 0,
-       "t": "없음",
-       "detail": {"volume_ratio": 1.89, "oi_pct": 0.29, "candle": "2026-11-29 21:00"}
+       "d": -1,
+       "t": "숏 셋업",
+       "detail": {"volume_ratio": 5.77, "price_pct": 1.21, "oi_pct": -1.76, "candle": "2026-11-29 22:00"}
       },
       {
        "d": 0,
@@ -143,56 +143,56 @@
      "범위": [
       {
        "d": 0,
-       "t": "53%",
-       "detail": {"low": 58200.1, "high": 59623.0, "position_pct": 53.3}
+       "t": "75%",
+       "detail": {"low": 58200.1, "high": 60088.9, "position_pct": 75.4}
       },
       {
        "d": 0,
-       "t": "51%",
-       "detail": {"low": 58200.1, "high": 59682.5, "position_pct": 51.1}
+       "t": "75%",
+       "detail": {"low": 58200.1, "high": 60088.9, "position_pct": 75.4}
       },
       {
        "d": 0,
-       "t": "34%",
-       "detail": {"low": 57256.5, "high": 62206.9, "position_pct": 34.4}
+       "t": "48%",
+       "detail": {"low": 57256.5, "high": 62206.9, "position_pct": 47.8}
       }
      ],
      "RSI": [
-      {"d": 0, "t": "51"},
-      {"d": 0, "t": "43"},
+      {"d": 0, "t": "64"},
+      {"d": 0, "t": "56"},
       {"d": 0, "t": "39"}
      ],
      "코인베이스": [
       {
        "d": -1,
-       "t": "1시간 −0.031%",
-       "detail": {"value_pct": -0.0309}
+       "t": "1시간 −0.007%",
+       "detail": {"value_pct": -0.0067}
       },
       {
        "d": -1,
-       "t": "4시간 평균 −0.019% (30일 15%)",
-       "detail": {"value_pct": -0.019}
+       "t": "4시간 평균 −0.017% (30일 19%)",
+       "detail": {"value_pct": -0.0165}
       },
       {
        "d": -1,
-       "t": "24시간 평균 −0.016%",
-       "detail": {"value_pct": -0.0157}
+       "t": "24시간 평균 −0.015%",
+       "detail": {"value_pct": -0.0152}
       }
      ]
     },
-    "md": "| 항목 | 15m | 1h | 4h |\n|---|---|---|---|\n| 구조 (EMA20·50 + 200선) | ⚪ 혼조 · 200선 아래 | 🔴 하락 · 완전 역배열 | 🔴 하락 · 완전 역배열 |\n| 가격+OI (최근 4봉) | ⚪ 가격↓·OI→ (가격 −0.2% · OI BN +0.3 · BY −0.6 · OK +0.1%) | 🟢 가격↑·OI↑ (가격 +0.3% · OI BN +1.2 · BY −0.1 · OK +1.4%) | 🔴 가격↓·OI↑ (가격 −0.4% · OI BN +2.4 · BY +2.2 · OK +2.1%) |\n| 흐름 (최근 4봉) | 🔴 매도 우위 (선물 0.46 · 현물 0.41) | ⚪ 중립 (선물 0.49 · 현물 0.52) | ⚪ 중립 (선물 0.50 · 현물 0.50) |\n| 거래량 (직전 봉) | ⚪ 0.4배 | ⚪ 1.9배 | ⚪ 1.8배 |\n| CVD 다이버전스 (24봉) | ⚪ 없음 | 🟢 저점 미확인 | ⚪ 없음 |\n| 셋업 (직전 봉) | ⚪ 없음 | ⚪ 없음 | ⚪ 없음 |\n| 범위 (최근 24봉) | ⚪ 53% | ⚪ 51% | ⚪ 34% |\n| RSI (14) | ⚪ 51 | ⚪ 43 | ⚪ 39 |\n| 코인베이스 (USDT 보정) | 🔴 1시간 −0.031% | 🔴 4시간 평균 −0.019% (30일 15%) | 🔴 24시간 평균 −0.016% |",
-    "conflicts": ["가격+OI: 🟢 1h 가격↑·OI↑ ↔ 🔴 4h 가격↓·OI↑"],
-    "changes": ["1h 가격+OI 🔴→🟢", "15m 흐름 🟢→🔴", "1h 거래량 🟢→⚪", "1h 셋업 🔴→⚪"],
-    "changes_vs_kst": "2026-11-29 21:01:08"
+    "md": "| 항목 | 15m | 1h | 4h |\n|---|---|---|---|\n| 구조 (EMA20·50 + 200선) | ⚪ 혼조 · 200선 위 | ⚪ 혼조 · 200선 아래 | 🔴 하락 · 완전 역배열 |\n| 가격+OI (최근 4봉) | ⚪ 가격↑·OI↓ (가격 +1.3% · OI BN −1.8 · BY −0.5 · OK −2.4%) | ⚪ 가격↑·OI↓ (가격 +1.8% · OI BN −1.7 · BY −1.0 · OK −1.4%) | 🔴 가격↓·OI↑ (가격 −0.4% · OI BN +2.4 · BY +2.2 · OK +2.0%) |\n| 흐름 (최근 4봉) | ⚪ 중립 (선물 0.52 · 현물 0.49) | ⚪ 중립 (선물 0.51 · 현물 0.50) | ⚪ 중립 (선물 0.50 · 현물 0.50) |\n| 거래량 (직전 봉) | ⚪ 1.2배 | 🟢 5.8배·상승봉 | ⚪ 1.8배 |\n| CVD 다이버전스 (24봉) | 🔴 고점 미확인 | ⚪ 없음 | ⚪ 없음 |\n| 셋업 (직전 봉) | 🟢 롱 셋업 | 🔴 숏 셋업 | ⚪ 없음 |\n| 범위 (최근 24봉) | ⚪ 75% | ⚪ 75% | ⚪ 48% |\n| RSI (14) | ⚪ 64 | ⚪ 56 | ⚪ 39 |\n| 코인베이스 (USDT 보정) | 🔴 1시간 −0.007% | 🔴 4시간 평균 −0.017% (30일 19%) | 🔴 24시간 평균 −0.015% |",
+    "conflicts": ["셋업: 🟢 15m 롱 셋업 ↔ 🔴 1h 숏 셋업"],
+    "changes": ["1h 구조 🔴→⚪", "1h 가격+OI 🟢→⚪", "15m 흐름 🔴→⚪", "1h 거래량 ⚪→🟢", "15m CVD 다이버전스 ⚪→🔴", "1h CVD 다이버전스 🟢→⚪", "15m 셋업 ⚪→🟢", "1h 셋업 ⚪→🔴"],
+    "changes_vs_kst": "2026-11-29 22:01:08"
    },
    "스윙": {
     "cols": ["1h", "4h", "1d"],
     "rows": {
      "구조": [
       {
-       "d": -1,
-       "t": "하락 · 완전 역배열",
-       "detail": {"close": 58936.1, "ema20": 59165.3, "ema50": 59545.2, "ema200": 60175.9}
+       "d": 0,
+       "t": "혼조 · 200선 아래",
+       "detail": {"close": 59651.0, "ema20": 59211.6, "ema50": 59549.3, "ema200": 60158.6}
       },
       {
        "d": -1,
@@ -207,12 +207,12 @@
      ],
      "가격+OI": [
       {
-       "d": 1,
-       "t": "가격↑·OI↑",
+       "d": 0,
+       "t": "가격↑·OI↓",
        "detail": {
         "window": "4시간",
-        "price_pct": 0.31,
-        "oi_pct": {"binance": 1.19, "bybit": -0.09, "okx": 1.43}
+        "price_pct": 1.83,
+        "oi_pct": {"binance": -1.67, "bybit": -1.03, "okx": -1.42}
        }
       },
       {
@@ -221,7 +221,7 @@
        "detail": {
         "window": "16시간",
         "price_pct": -0.42,
-        "oi_pct": {"binance": 2.35, "bybit": 2.24, "okx": 2.14}
+        "oi_pct": {"binance": 2.35, "bybit": 2.24, "okx": 2.02}
        }
       },
       {
@@ -230,15 +230,15 @@
        "detail": {
         "window": "4일",
         "price_pct": -0.77,
-        "oi_pct": {"binance": 2.45, "bybit": 2.83, "okx": 5.33}
+        "oi_pct": {"binance": 2.45, "bybit": 2.83, "okx": 2.85}
        }
       }
      ],
      "흐름": [
       {
        "d": 0,
-       "t": "엇갈림",
-       "detail": {"window": "4시간", "futures": 0.4949, "spot": 0.5165}
+       "t": "중립",
+       "detail": {"window": "4시간", "futures": 0.508, "spot": 0.4981}
       },
       {
        "d": 0,
@@ -253,9 +253,9 @@
      ],
      "거래량": [
       {
-       "d": 0,
-       "t": "1.9배",
-       "detail": {"ratio": 1.89, "candle": "2026-11-29 21:00"}
+       "d": 1,
+       "t": "5.8배·상승봉",
+       "detail": {"ratio": 5.77, "candle": "2026-11-29 22:00", "candle_delta_btc": 858.425}
       },
       {
        "d": 0,
@@ -269,19 +269,15 @@
       }
      ],
      "CVD 다이버전스": [
-      {
-       "d": 1,
-       "t": "저점 미확인",
-       "detail": {"new_low": 58200.1, "prev_low": 58900.3, "cvd_new_min": -516.0, "cvd_prev_min": -582.0, "at": "2026-11-29 19:00"}
-      },
+      {"d": 0, "t": "없음"},
       {"d": 0, "t": "없음"},
       {"d": 0, "t": "없음"}
      ],
      "셋업": [
       {
-       "d": 0,
-       "t": "없음",
-       "detail": {"volume_ratio": 1.89, "oi_pct": 0.29, "candle": "2026-11-29 21:00"}
+       "d": -1,
+       "t": "숏 셋업",
+       "detail": {"volume_ratio": 5.77, "price_pct": 1.21, "oi_pct": -1.76, "candle": "2026-11-29 22:00"}
       },
       {
        "d": 0,
@@ -297,55 +293,55 @@
      "범위": [
       {
        "d": 0,
-       "t": "51%",
-       "detail": {"low": 58200.1, "high": 59682.5, "position_pct": 51.1}
+       "t": "75%",
+       "detail": {"low": 58200.1, "high": 60088.9, "position_pct": 75.4}
       },
       {
        "d": 0,
-       "t": "34%",
-       "detail": {"low": 57256.5, "high": 62206.9, "position_pct": 34.4}
+       "t": "48%",
+       "detail": {"low": 57256.5, "high": 62206.9, "position_pct": 47.8}
       },
       {
        "d": 1,
-       "t": "15%",
-       "detail": {"low": 55126.7, "high": 80888.0, "position_pct": 14.9}
+       "t": "17%",
+       "detail": {"low": 55126.7, "high": 80888.0, "position_pct": 17.5}
       }
      ],
      "RSI": [
-      {"d": 0, "t": "43"},
+      {"d": 0, "t": "56"},
       {"d": 0, "t": "39"},
       {"d": 1, "t": "26"}
      ],
      "코인베이스": [
       {
        "d": -1,
-       "t": "1시간 −0.031%",
-       "detail": {"value_pct": -0.0309}
+       "t": "1시간 −0.007%",
+       "detail": {"value_pct": -0.0067}
       },
       {
        "d": -1,
-       "t": "4시간 평균 −0.019% (30일 15%)",
-       "detail": {"value_pct": -0.019}
+       "t": "4시간 평균 −0.017% (30일 19%)",
+       "detail": {"value_pct": -0.0165}
       },
       {
        "d": -1,
-       "t": "24시간 평균 −0.016%",
-       "detail": {"value_pct": -0.0157}
+       "t": "24시간 평균 −0.015%",
+       "detail": {"value_pct": -0.0152}
       }
      ]
     },
-    "md": "| 항목 | 1h | 4h | 1d |\n|---|---|---|---|\n| 구조 (EMA20·50 + 200선) | 🔴 하락 · 완전 역배열 | 🔴 하락 · 완전 역배열 | 🔴 하락 · 완전 역배열 |\n| 가격+OI (최근 4봉) | 🟢 가격↑·OI↑ (가격 +0.3% · OI BN +1.2 · BY −0.1 · OK +1.4%) | 🔴 가격↓·OI↑ (가격 −0.4% · OI BN +2.4 · BY +2.2 · OK +2.1%) | 🔴 가격↓·OI↑ (가격 −0.8% · OI BN +2.5 · BY +2.8 · OK +5.3%) |\n| 흐름 (최근 4봉) | ⚪ 엇갈림 (선물 0.49 · 현물 0.52) | ⚪ 중립 (선물 0.50 · 현물 0.50) | ⚪ 중립 (선물 0.50 · 현물 0.51) |\n| 거래량 (직전 봉) | ⚪ 1.9배 | ⚪ 1.8배 | ⚪ 0.4배 |\n| CVD 다이버전스 (24봉) | 🟢 저점 미확인 | ⚪ 없음 | ⚪ 없음 |\n| 셋업 (직전 봉) | ⚪ 없음 | ⚪ 없음 | ⚪ 없음 |\n| 범위 (최근 24봉) | ⚪ 51% | ⚪ 34% | 🟢 15% |\n| RSI (14) | ⚪ 43 | ⚪ 39 | 🟢 26 |\n| 코인베이스 (USDT 보정) | 🔴 1시간 −0.031% | 🔴 4시간 평균 −0.019% (30일 15%) | 🔴 24시간 평균 −0.016% |",
-    "conflicts": ["가격+OI: 🟢 1h 가격↑·OI↑ ↔ 🔴 4h 가격↓·OI↑ · 1d 가격↓·OI↑"],
-    "changes": ["1h 가격+OI ⚪→🟢", "1h 흐름 🔴→⚪", "1h 거래량 🟢→⚪", "1h 셋업 🔴→⚪"],
-    "changes_vs_kst": "2026-11-29 21:01:08"
+    "md": "| 항목 | 1h | 4h | 1d |\n|---|---|---|---|\n| 구조 (EMA20·50 + 200선) | ⚪ 혼조 · 200선 아래 | 🔴 하락 · 완전 역배열 | 🔴 하락 · 완전 역배열 |\n| 가격+OI (최근 4봉) | ⚪ 가격↑·OI↓ (가격 +1.8% · OI BN −1.7 · BY −1.0 · OK −1.4%) | 🔴 가격↓·OI↑ (가격 −0.4% · OI BN +2.4 · BY +2.2 · OK +2.0%) | 🔴 가격↓·OI↑ (가격 −0.8% · OI BN +2.5 · BY +2.8 · OK +2.9%) |\n| 흐름 (최근 4봉) | ⚪ 중립 (선물 0.51 · 현물 0.50) | ⚪ 중립 (선물 0.50 · 현물 0.50) | ⚪ 중립 (선물 0.50 · 현물 0.51) |\n| 거래량 (직전 봉) | 🟢 5.8배·상승봉 | ⚪ 1.8배 | ⚪ 0.4배 |\n| CVD 다이버전스 (24봉) | ⚪ 없음 | ⚪ 없음 | ⚪ 없음 |\n| 셋업 (직전 봉) | 🔴 숏 셋업 | ⚪ 없음 | ⚪ 없음 |\n| 범위 (최근 24봉) | ⚪ 75% | ⚪ 48% | 🟢 17% |\n| RSI (14) | ⚪ 56 | ⚪ 39 | 🟢 26 |\n| 코인베이스 (USDT 보정) | 🔴 1시간 −0.007% | 🔴 4시간 평균 −0.017% (30일 19%) | 🔴 24시간 평균 −0.015% |",
+    "conflicts": [],
+    "changes": ["1h 구조 🔴→⚪", "1h 가격+OI 🟢→⚪", "1h 거래량 ⚪→🟢", "1h CVD 다이버전스 🟢→⚪", "1h 셋업 ⚪→🔴"],
+    "changes_vs_kst": "2026-11-29 22:01:08"
    }
   },
   "funding_view": {
-   "current_pct": {"binance": 0.00275, "bybit": 0.000346, "okx": -0.000187},
+   "current_pct": {"binance": 0.005813, "bybit": 0.001821, "okx": 0.002525},
    "next_settle_kst": "2026-11-30 01:00:00",
-   "minutes_to_settle_from_collect": 179,
+   "minutes_to_settle_from_collect": 119,
    "sum_7d_pct": {"binance": 0.106176, "bybit": 0.050077, "okx": 0.078196},
-   "long_ratio": {"d": 0, "long_pct": 76.11, "long_pct_24h_ago": 74.15, "pct_21d": 88.8},
+   "long_ratio": {"d": -1, "long_pct": 77.09, "long_pct_24h_ago": 74.64, "pct_21d": 93.0},
    "단타": {
     "level": {"d": 0, "value_pct": 0.0015, "pct_30d": 20.0},
     "trend": {
@@ -365,68 +361,68 @@
    }
   },
   "oi_change_pct": {
-   "15m": {"binance": 0.1057, "bybit": -0.015, "okx": -0.1175},
-   "1h": {"binance": 0.3176, "bybit": -0.637, "okx": 0.0694},
-   "4h": {"binance": 1.1934, "bybit": -0.0924, "okx": 1.4317},
-   "24h": {"binance": 2.0471, "bybit": 0.9381, "okx": 2.3684}
+   "15m": {"binance": -0.066, "bybit": 0.294, "okx": 0.2514},
+   "1h": {"binance": -1.7538, "bybit": -0.4964, "okx": -2.3606},
+   "4h": {"binance": -1.6668, "bybit": -1.0332, "okx": -1.4226},
+   "24h": {"binance": 0.0073, "bybit": 0.4187, "okx": -0.032}
   },
   "oi_drop_condition": {
    "met": false,
    "exchanges_both_down": 1,
    "by_exchange": {
-    "binance": {"1h": 0.3176, "15m": 0.1057, "both_down": false},
-    "bybit": {"1h": -0.637, "15m": -0.015, "both_down": true},
-    "okx": {"1h": 0.0694, "15m": -0.1175, "both_down": false}
+    "binance": {"1h": -1.7538, "15m": -0.066, "both_down": true},
+    "bybit": {"1h": -0.4964, "15m": 0.294, "both_down": false},
+    "okx": {"1h": -2.3606, "15m": 0.2514, "both_down": false}
    },
    "rule": "1h·15분 OI 모두 감소한 거래소가 3곳 중 2곳 이상"
   },
-  "coinbase_adjusted": {"basis": "USDT 보정, 완성 1시간봉 종가", "last_hour_kst": "2026-11-29 21:00", "usdt_usd": 0.99912, "v1h_pct": -0.0309, "avg4h_pct": -0.019, "avg24h_pct": -0.0157, "avg4h_24h_ago_pct": -0.014, "avg4h_pct_30d": 15.3, "hours_used": 897},
-  "coinbase_combo": {"price_down_premium_up": false, "premium_change_24h_pctp": -0.005, "price_change_24h_pct": -0.383},
+  "coinbase_adjusted": {"basis": "USDT 보정, 완성 1시간봉 종가", "last_hour_kst": "2026-11-29 22:00", "usdt_usd": 0.99916, "v1h_pct": -0.0067, "avg4h_pct": -0.0165, "avg24h_pct": -0.0152, "avg4h_24h_ago_pct": -0.0129, "avg4h_pct_30d": 18.8, "hours_used": 897},
+  "coinbase_combo": {"price_down_premium_up": false, "premium_change_24h_pctp": -0.0036, "price_change_24h_pct": 0.928},
   "cvd_btc": {
-   "futures": {"last_1h": -621.49, "last_4h": -350.14, "last_24h": -377.62},
-   "spot": {"last_1h": -179.2, "last_4h": 113.9, "last_24h": -223.6}
+   "futures": {"last_1h": 858.42, "last_4h": 806.96, "last_24h": 1062.73},
+   "spot": {"last_1h": -24.91, "last_4h": -17.91, "last_24h": -188.92}
   },
   "funding_pct": {
-   "predicted": {"binance": 0.00275, "bybit": 0.000346, "okx": -0.000187},
-   "predicted_8h": {"binance": 0.00275, "bybit": 0.000346, "okx": -0.000187},
+   "predicted": {"binance": 0.005813, "bybit": 0.001821, "okx": 0.002525},
+   "predicted_8h": {"binance": 0.005813, "bybit": 0.001821, "okx": 0.002525},
    "interval_hours": {"binance": 8.0, "bybit": 8.0, "okx": 8.0},
    "sum_7d": {"binance": 0.106176, "bybit": 0.050077, "okx": 0.078196},
    "next_settle_kst": "2026-11-30 01:00:00"
   },
-  "long_pct": {"binance_global": 76.11, "binance_global_24h_ago": 74.15, "binance_global_pct_21d": 88.8, "binance_top_position": 66.62, "bybit": 72.19, "okx": 74.85},
-  "premium_index_pct": -0.0443,
-  "premium_index_24h_ago_pct": -0.0472,
-  "basis_quarter_pct": 0.25,
-  "basis_quarter_24h_ago_pct": 0.35,
+  "long_pct": {"binance_global": 77.09, "binance_global_24h_ago": 74.64, "binance_global_pct_21d": 93.0, "binance_top_position": 66.57, "bybit": 73.35, "okx": 75.81},
+  "premium_index_pct": -0.0133,
+  "premium_index_24h_ago_pct": -0.0586,
+  "basis_quarter_pct": 0.28,
+  "basis_quarter_24h_ago_pct": 0.39,
   "orderbook": {
    "spread_bps": 0.017,
-   "depth_0.1%": {"bid_btc": 191.62, "ask_btc": 235.32, "imbalance": -0.102}
+   "depth_0.1%": {"bid_btc": 196.31, "ask_btc": 175.53, "imbalance": 0.056}
   },
   "levels": {
    "단타": {
-    "ref_price": 58958.1,
+    "ref_price": 59623.5,
     "tf": "1h",
-    "atr": 368.4,
-    "buffer": 184.2,
-    "resistance": [59434.5, 59553.3, 59623.0],
-    "support": [58200.1],
-    "near_levels": [58900.3, 59105.6, 59121.0],
-    "long": {"invalidation": 58015.9, "target": 59434.5, "target_basis": "가격대", "rr": 0.51, "target2": 59553.3, "rr2": 0.63, "rr_used": 0.51, "meets_rr": false},
-    "short": {"invalidation": 59618.7, "target": 58200.1, "target_basis": "가격대", "rr": 1.15, "rr_used": 1.15, "meets_rr": false},
+    "atr": 431.8,
+    "buffer": 215.9,
+    "resistance": [60088.9, 60243.1],
+    "support": [59121.0, 59105.6, 58900.3],
+    "near_levels": [59434.5, 59553.3, 59623.0, 59682.5],
+    "long": {"invalidation": 58905.1, "target": 60088.9, "target_basis": "가격대", "rr": 0.65, "target2": 60243.1, "rr2": 0.86, "rr_used": 0.65, "meets_rr": false},
+    "short": {"invalidation": 60304.8, "target": 59121.0, "target_basis": "가격대", "rr": 0.74, "target2": 59105.6, "rr2": 0.76, "rr_used": 0.74, "meets_rr": false},
     "rr_min": 2.0,
     "confirm_close": "1h"
    },
    "스윙": {
-    "ref_price": 58958.1,
+    "ref_price": 59623.5,
     "tf": "4h",
     "atr": 881.4,
     "buffer": 440.7,
-    "resistance": [59682.5, 59877.6, 60351.2],
-    "support": [58200.1, 57256.5],
-    "near_levels": [58750.0, 58900.3],
-    "long": {"invalidation": 57759.4, "target": 59682.5, "target_basis": "가격대", "rr": 0.6, "target2": 59877.6, "rr2": 0.77, "rr_after_funding": 0.6, "rr_used": 0.6, "meets_rr": false},
-    "short": {"invalidation": 60123.2, "target": 58200.1, "target_basis": "가격대", "rr": 0.65, "target2": 57256.5, "rr2": 1.46, "rr_after_funding": 0.66, "rr_used": 0.66, "meets_rr": false},
-    "funding_cost_note": "예상 펀딩 9회(약 3일) 기준 롱 비용 5.1 USDT(음수면 롱이 받음)",
+    "resistance": [60088.9, 60351.2, 61603.3],
+    "support": [58900.3, 58750.0, 58200.1],
+    "near_levels": [59877.6],
+    "long": {"invalidation": 58459.6, "target": 60088.9, "target_basis": "가격대", "rr": 0.4, "target2": 60351.2, "rr2": 0.63, "rr_after_funding": 0.38, "rr_used": 0.38, "meets_rr": false},
+    "short": {"invalidation": 60529.6, "target": 58900.3, "target_basis": "가격대", "rr": 0.8, "target2": 58750.0, "rr2": 0.96, "rr_after_funding": 0.82, "rr_used": 0.82, "meets_rr": false},
+    "funding_cost_note": "예상 펀딩 9회(약 3일) 기준 롱 비용 18.2 USDT(음수면 롱이 받음)",
     "rr_min": 2.0,
     "confirm_close": "4h"
    }
@@ -454,35 +450,35 @@
   "not_included": "실제 청산액·청산 히트맵, ETF 자금 흐름, 온체인, 거시 지표는 이 스냅샷에 없음 — 별도 확인 필요"
  },
  "cross_exchange": {
-  "last_prices": {"binance": 58958.1, "bybit": 58968.8, "okx": 58966.0},
-  "max_last_spread_pct": 0.0181,
-  "last_index_gap_pct": {"binance": -0.0415, "bybit": -0.0329, "okx": -0.0402},
-  "funding_predicted_8h_equiv_pct": {"binance": 0.00275, "bybit": 0.000346, "okx": -0.000187},
-  "oi_live_btc": {"binance": 101328.269, "bybit": 70932.865, "okx": 33229.771},
-  "oi_change_1h_pct": {"binance": 0.3176, "bybit": -0.637, "okx": 0.0694},
-  "oi_change_4h_pct": {"binance": 1.1934, "bybit": -0.0924, "okx": 1.4317},
-  "oi_change_24h_pct": {"binance": 2.0471, "bybit": 0.9381, "okx": 2.3684}
+  "last_prices": {"binance": 59623.5, "bybit": 59630.1, "okx": 59621.6},
+  "max_last_spread_pct": 0.0143,
+  "last_index_gap_pct": {"binance": -0.0439, "bybit": -0.0307, "okx": -0.0461},
+  "funding_predicted_8h_equiv_pct": {"binance": 0.005813, "bybit": 0.001821, "okx": 0.002525},
+  "oi_live_btc": {"binance": 99583.247, "bybit": 70623.718, "okx": 32474.953},
+  "oi_change_1h_pct": {"binance": -1.7538, "bybit": -0.4964, "okx": -2.3606},
+  "oi_change_4h_pct": {"binance": -1.6668, "bybit": -1.0332, "okx": -1.4226},
+  "oi_change_24h_pct": {"binance": 0.0073, "bybit": 0.4187, "okx": -0.032}
  },
  "binance": {
   "contract": "Binance BTCUSDT USDT-M 무기한",
   "price_unit": "USDT",
   "oi_unit": "BTC",
   "price": {
-   "last": 58958.1,
-   "last_time_kst": "2026-11-29 22:01:02",
-   "mark": 58960.03597451,
-   "index": 58982.5773913,
-   "mark_index_time_kst": "2026-11-29 22:01:05",
-   "last_index_gap_pct": -0.0415,
-   "change_24h_pct": -0.383,
-   "high_24h": 59682.5,
+   "last": 59623.5,
+   "last_time_kst": "2026-11-29 23:01:01",
+   "mark": 59626.76063768,
+   "index": 59649.71108696,
+   "mark_index_time_kst": "2026-11-29 23:01:05",
+   "last_index_gap_pct": -0.0439,
+   "change_24h_pct": 0.928,
+   "high_24h": 60088.9,
    "low_24h": 58200.1,
-   "quote_volume_24h_usdt": 6109296379.0
+   "quote_volume_24h_usdt": 7168996141.0
   },
   "funding": {
-   "predicted": {"rate_pct": 0.00275, "settles_at_kst": "2026-11-30 01:00:00"},
+   "predicted": {"rate_pct": 0.005813, "settles_at_kst": "2026-11-30 01:00:00"},
    "interval_hours": 8.0,
-   "predicted_8h_equiv_pct": 0.00275,
+   "predicted_8h_equiv_pct": 0.005813,
    "last_settled": [
     {"time_kst": "2026-11-29 17:00:00", "rate_pct": 0.004076},
     {"time_kst": "2026-11-29 09:00:00", "rate_pct": 0.006056},
@@ -517,65 +513,64 @@
    "settled_30d_pct": [0.004306, 0.01, 0.01, 0.01, 0.01, 0.01, 0.01, 0.01, 0.01, 0.008758, 0.009118, 0.01, 0.01, 0.01, 0.01, 0.01, 0.01, 0.002405, 0.01, 0.01, 0.01, 0.005491, 0.009043, 0.01, 0.001332, 0.001302, 0.005257, 0.007157, 0.00342, 0.00593, 0.01, 0.01, 0.01, 0.01, 0.005925, 0.007999, 0.008011, 0.006639, 0.003453, 0.00622, 0.008904, 0.01, 0.00127, 0.004045, 0.005972, 0.004461, 0.003872, 0.004667, 0.002303, -0.000247, -0.001265, 0.000717, 0.006177, -0.000569, -0.000124, 0.003565, 0.006014, 0.003132, 0.005963, 0.009412, 0.006781, 0.001785, 0.002034, 0.000706, 0.002551, -0.006069, 0.001925, 0.000922, -0.002696, 0.005476, -0.000988, 0.002072, 0.00357, 0.004159, 0.002845, 0.006007, 0.002227, 0.007286, 0.007217, 0.006085, 0.007969, 0.008489, 0.004502, 0.009858, 0.005026, 0.001156, 0.008319, 0.007071, 0.003174, 0.006056, 0.004076]
   },
   "open_interest": {
-   "live_btc": 101328.269,
-   "live_time_kst": "2026-11-29 22:01:02",
-   "history_reference": {"time_kst": "2026-11-29 21:55:00", "btc": 101328.526, "usd": 5968250181.0},
+   "live_btc": 99583.247,
+   "live_time_kst": "2026-11-29 23:01:02",
+   "history_reference": {"time_kst": "2026-11-29 22:55:00", "btc": 99551.447, "usd": 5938554895.0},
    "change": {
     "15m": {
-     "from_time_kst": "2026-11-29 21:40:00",
-     "to_time_kst": "2026-11-29 21:55:00",
+     "from_time_kst": "2026-11-29 22:40:00",
+     "to_time_kst": "2026-11-29 22:55:00",
      "span_minutes": 15,
-     "from_btc": 101221.567,
-     "to_btc": 101328.526,
-     "change_btc": 106.959,
-     "change_pct": 0.1057,
-     "price_from": 58828.3,
-     "price_to": 58903.8,
-     "price_change_pct": 0.1283,
-     "combo": "가격↑·OI↑"
+     "from_btc": 99617.182,
+     "to_btc": 99551.447,
+     "change_btc": -65.735,
+     "change_pct": -0.066,
+     "price_from": 59616.0,
+     "price_to": 59651.7,
+     "price_change_pct": 0.0599,
+     "combo": "가격↑·OI↓"
     },
     "1h": {
-     "from_time_kst": "2026-11-29 20:55:00",
-     "to_time_kst": "2026-11-29 21:55:00",
+     "from_time_kst": "2026-11-29 21:55:00",
+     "to_time_kst": "2026-11-29 22:55:00",
      "span_minutes": 60,
-     "from_btc": 101007.697,
-     "to_btc": 101328.526,
-     "change_btc": 320.829,
-     "change_pct": 0.3176,
-     "price_from": 59007.3,
-     "price_to": 58903.8,
-     "price_change_pct": -0.1754,
-     "combo": "가격↓·OI↑"
+     "from_btc": 101328.526,
+     "to_btc": 99551.447,
+     "change_btc": -1777.079,
+     "change_pct": -1.7538,
+     "price_from": 58903.8,
+     "price_to": 59651.7,
+     "price_change_pct": 1.2697,
+     "combo": "가격↑·OI↓"
     },
     "4h": {
-     "from_time_kst": "2026-11-29 17:55:00",
-     "to_time_kst": "2026-11-29 21:55:00",
+     "from_time_kst": "2026-11-29 18:55:00",
+     "to_time_kst": "2026-11-29 22:55:00",
      "span_minutes": 240,
-     "from_btc": 100133.516,
-     "to_btc": 101328.526,
-     "change_btc": 1195.01,
-     "change_pct": 1.1934,
-     "price_from": 58722.0,
-     "price_to": 58903.8,
-     "price_change_pct": 0.3096,
-     "combo": "가격↑·OI↑"
+     "from_btc": 101238.872,
+     "to_btc": 99551.447,
+     "change_btc": -1687.425,
+     "change_pct": -1.6668,
+     "price_from": 58579.9,
+     "price_to": 59651.7,
+     "price_change_pct": 1.8296,
+     "combo": "가격↑·OI↓"
     },
     "24h": {
-     "from_time_kst": "2026-11-28 21:55:00",
-     "to_time_kst": "2026-11-29 21:55:00",
+     "from_time_kst": "2026-11-28 22:55:00",
+     "to_time_kst": "2026-11-29 22:55:00",
      "span_minutes": 1440,
-     "from_btc": 99295.839,
-     "to_btc": 101328.526,
-     "change_btc": 2032.687,
-     "change_pct": 2.0471,
-     "price_from": 59218.2,
-     "price_to": 58903.8,
-     "price_change_pct": -0.5309,
-     "combo": "가격↓·OI↑"
+     "from_btc": 99544.132,
+     "to_btc": 99551.447,
+     "change_btc": 7.315,
+     "change_pct": 0.0073,
+     "price_from": 59058.8,
+     "price_to": 59651.7,
+     "price_change_pct": 1.0039,
+     "combo": "가격↑·OI↑"
     }
    },
    "series_1h": [
-    ["2026-11-28 22:00", 99311.1],
     ["2026-11-28 23:00", 99546.6],
     ["2026-11-29 00:00", 99452.9],
     ["2026-11-29 01:00", 98773.4],
@@ -598,7 +593,8 @@
     ["2026-11-29 18:00", 100165.3],
     ["2026-11-29 19:00", 101230.4],
     ["2026-11-29 20:00", 101450.2],
-    ["2026-11-29 21:00", 101036.0]
+    ["2026-11-29 21:00", 101036.0],
+    ["2026-11-29 22:00", 101339.7]
    ],
    "series_1d": [
     ["2026-10-31 09:00", 96319.8],
@@ -637,12 +633,11 @@
    "global_account": {
     "basis": "전체 계정 수 기준",
     "period": "1h",
-    "time_kst": "2026-11-29 22:00:00",
-    "long_pct": 76.11,
-    "short_pct": 23.89,
-    "ratio": 3.1859,
+    "time_kst": "2026-11-29 23:00:00",
+    "long_pct": 77.09,
+    "short_pct": 22.91,
+    "ratio": 3.3649,
     "series_24h": [
-     ["2026-11-28 23:00", 2.8685, 74.15],
      ["2026-11-29 00:00", 2.9432, 74.64],
      ["2026-11-29 01:00", 3.0064, 75.04],
      ["2026-11-29 02:00", 3.0453, 75.28],
@@ -665,20 +660,20 @@
      ["2026-11-29 19:00", 3.2373, 76.4],
      ["2026-11-29 20:00", 3.2481, 76.46],
      ["2026-11-29 21:00", 3.2772, 76.62],
-     ["2026-11-29 22:00", 3.1859, 76.11]
+     ["2026-11-29 22:00", 3.1859, 76.11],
+     ["2026-11-29 23:00", 3.3649, 77.09]
     ],
-    "long_pct_pct_21d": 88.8,
+    "long_pct_pct_21d": 93.0,
     "pct_window_hours": 500
    },
    "top_trader_position": {
     "basis": "상위 트레이더 포지션 규모 기준",
     "period": "1h",
-    "time_kst": "2026-11-29 21:00:00",
-    "long_pct": 66.62,
-    "short_pct": 33.38,
-    "ratio": 1.9958,
+    "time_kst": "2026-11-29 22:00:00",
+    "long_pct": 66.57,
+    "short_pct": 33.43,
+    "ratio": 1.9917,
     "series_24h": [
-     ["2026-11-28 22:00", 2.0091, 66.77],
      ["2026-11-28 23:00", 2.0104, 66.78],
      ["2026-11-29 00:00", 2.0331, 67.03],
      ["2026-11-29 01:00", 2.0446, 67.16],
@@ -701,60 +696,49 @@
      ["2026-11-29 18:00", 1.982, 66.47],
      ["2026-11-29 19:00", 1.9857, 66.51],
      ["2026-11-29 20:00", 1.9763, 66.4],
-     ["2026-11-29 21:00", 1.9958, 66.62]
+     ["2026-11-29 21:00", 1.9958, 66.62],
+     ["2026-11-29 22:00", 1.9917, 66.57]
     ]
    }
   },
   "flow": {
-   "last_1h": {"closed_candles": 1, "from_kst": "2026-11-29 21:00", "to_kst": "2026-11-29 22:00", "delta_btc": -621.49, "taker_buy_ratio": 0.4583, "volume_btc": 7450.74},
-   "last_4h": {"closed_candles": 4, "from_kst": "2026-11-29 18:00", "to_kst": "2026-11-29 22:00", "delta_btc": -350.14, "taker_buy_ratio": 0.4949, "volume_btc": 34400.69},
-   "last_24h": {"closed_candles": 24, "from_kst": "2026-11-28 22:00", "to_kst": "2026-11-29 22:00", "delta_btc": -377.62, "taker_buy_ratio": 0.4982, "volume_btc": 103399.66},
-   "current_partial": {"open_time_kst": "2026-11-29 22:00", "minutes_elapsed": 1, "delta_btc": 45.25, "taker_buy_ratio": 0.7292, "volume_btc": 98.72}
+   "last_1h": {"closed_candles": 1, "from_kst": "2026-11-29 22:00", "to_kst": "2026-11-29 23:00", "delta_btc": 858.42, "taker_buy_ratio": 0.518, "volume_btc": 23850.76},
+   "last_4h": {"closed_candles": 4, "from_kst": "2026-11-29 19:00", "to_kst": "2026-11-29 23:00", "delta_btc": 806.96, "taker_buy_ratio": 0.508, "volume_btc": 50691.6},
+   "last_24h": {"closed_candles": 24, "from_kst": "2026-11-28 23:00", "to_kst": "2026-11-29 23:00", "delta_btc": 1062.73, "taker_buy_ratio": 0.5044, "volume_btc": 121091.36},
+   "current_partial": {"open_time_kst": "2026-11-29 23:00", "minutes_elapsed": 1, "delta_btc": -18.62, "taker_buy_ratio": 0.3983, "volume_btc": 91.59}
   },
-  "range_24h": {"high": 59682.5, "high_candle_kst": "2026-11-29 02:00", "low": 58200.1, "low_candle_kst": "2026-11-29 19:00", "candles": 24},
+  "range_24h": {"high": 60088.9, "high_candle_kst": "2026-11-29 22:00", "low": 58200.1, "low_candle_kst": "2026-11-29 19:00", "candles": 24},
   "range_7d": {"high": 64572.8, "high_candle_kst": "2026-11-23 21:00", "low": 57256.5, "low_candle_kst": "2026-11-25 21:00", "candles": 42},
   "timeframes": {
    "5m": {
     "closed_candles_used": 299,
-    "last_closed": {"open_time_kst": "2026-11-29 21:55", "open": 58903.8, "high": 58952.0, "low": 58887.2, "close": 58936.1, "volume_btc": 256.177, "delta_btc": 67.459},
+    "last_closed": {"open_time_kst": "2026-11-29 22:55", "open": 59651.7, "high": 59688.0, "low": 59582.7, "close": 59651.0, "volume_btc": 499.131, "delta_btc": 15.865},
     "trend": "상승",
-    "ema20": 58867.5,
-    "ema50": 58856.1,
-    "ema200": 59087.9,
-    "rsi14": 54.7,
-    "rsi14_3bars_ago": 48.8,
-    "adx14": 25.2,
-    "atr14": 130.9,
-    "atr14_pct": 0.222,
+    "ema20": 59297.8,
+    "ema50": 59078.5,
+    "ema200": 59124.8,
+    "rsi14": 65.9,
+    "rsi14_3bars_ago": 65.7,
+    "adx14": 31.2,
+    "atr14": 200.8,
+    "atr14_pct": 0.337,
     "volume_ratio_20": 0.34,
-    "cvd_last_12_bars_btc": -621.5,
+    "cvd_last_12_bars_btc": 858.4,
     "swings": {
      "highs": [
-      {"time_kst": "2026-11-29 20:35", "price": 59183.4},
-      {"time_kst": "2026-11-29 21:10", "price": 59157.8},
-      {"time_kst": "2026-11-29 21:40", "price": 58955.2}
+      {"time_kst": "2026-11-29 21:40", "price": 58955.2},
+      {"time_kst": "2026-11-29 22:00", "price": 59021.6},
+      {"time_kst": "2026-11-29 22:30", "price": 60088.9}
      ],
      "lows": [
-      {"time_kst": "2026-11-29 19:15", "price": 58200.1},
       {"time_kst": "2026-11-29 19:45", "price": 58309.2},
-      {"time_kst": "2026-11-29 21:30", "price": 58678.4}
+      {"time_kst": "2026-11-29 21:30", "price": 58678.4},
+      {"time_kst": "2026-11-29 22:10", "price": 58833.7}
      ]
     },
-    "current": {"open_time_kst": "2026-11-29 22:00", "high": 58967.7, "low": 58921.6, "close": 58955.0, "volume_btc": 96.32, "delta_btc": 44.032},
-    "short_setup": {"evaluable": true, "triggered": false, "candle_open_kst": "2026-11-29 21:50", "bars_back": 2, "volume_ratio_20": 0.54, "price_change_pct": -0.011, "oi_change_pct": 0.0456},
+    "current": {"open_time_kst": "2026-11-29 23:00", "high": 59664.7, "low": 59590.8, "close": 59623.5, "volume_btc": 94.651, "delta_btc": -19.565},
+    "short_setup": {"evaluable": true, "triggered": false, "candle_open_kst": "2026-11-29 22:50", "bars_back": 2, "volume_ratio_20": 0.83, "price_change_pct": 0.381, "oi_change_pct": 0.1152},
     "candles": [
-     {"open_time_kst": "2026-11-29 20:00", "open": 58485.0, "high": 58825.0, "low": 58464.0, "close": 58743.3, "volume_btc": 2540.369, "taker_buy_btc": 1498.361, "delta_btc": 456.353, "closed": true},
-     {"open_time_kst": "2026-11-29 20:05", "open": 58743.3, "high": 58743.3, "low": 58644.5, "close": 58668.4, "volume_btc": 622.615, "taker_buy_btc": 317.904, "delta_btc": 13.193, "closed": true},
-     {"open_time_kst": "2026-11-29 20:10", "open": 58668.4, "high": 58673.7, "low": 58638.5, "close": 58658.3, "volume_btc": 278.419, "taker_buy_btc": 111.011, "delta_btc": -56.397, "closed": true},
-     {"open_time_kst": "2026-11-29 20:15", "open": 58658.4, "high": 58762.2, "low": 58658.3, "close": 58734.1, "volume_btc": 389.806, "taker_buy_btc": 248.909, "delta_btc": 108.012, "closed": true},
-     {"open_time_kst": "2026-11-29 20:20", "open": 58734.1, "high": 58756.7, "low": 58690.7, "close": 58693.5, "volume_btc": 267.682, "taker_buy_btc": 105.884, "delta_btc": -55.914, "closed": true},
-     {"open_time_kst": "2026-11-29 20:25", "open": 58693.5, "high": 58783.5, "low": 58693.5, "close": 58783.5, "volume_btc": 322.166, "taker_buy_btc": 178.267, "delta_btc": 34.368, "closed": true},
-     {"open_time_kst": "2026-11-29 20:30", "open": 58783.4, "high": 58944.2, "low": 58765.4, "close": 58902.0, "volume_btc": 2423.677, "taker_buy_btc": 1385.026, "delta_btc": 346.375, "closed": true},
-     {"open_time_kst": "2026-11-29 20:35", "open": 58902.0, "high": 59183.4, "low": 58902.0, "close": 59110.7, "volume_btc": 2524.412, "taker_buy_btc": 1341.012, "delta_btc": 157.612, "closed": true},
-     {"open_time_kst": "2026-11-29 20:40", "open": 59110.8, "high": 59118.8, "low": 58984.1, "close": 58986.4, "volume_btc": 809.253, "taker_buy_btc": 254.058, "delta_btc": -301.137, "closed": true},
-     {"open_time_kst": "2026-11-29 20:45", "open": 58986.4, "high": 59028.0, "low": 58971.5, "close": 59025.0, "volume_btc": 376.249, "taker_buy_btc": 182.087, "delta_btc": -12.075, "closed": true},
-     {"open_time_kst": "2026-11-29 20:50", "open": 59024.9, "high": 59065.5, "low": 59002.2, "close": 59007.3, "volume_btc": 405.338, "taker_buy_btc": 217.208, "delta_btc": 29.078, "closed": true},
-     {"open_time_kst": "2026-11-29 20:55", "open": 59007.3, "high": 59129.8, "low": 59001.9, "close": 59071.6, "volume_btc": 387.058, "taker_buy_btc": 213.826, "delta_btc": 40.594, "closed": true},
      {"open_time_kst": "2026-11-29 21:00", "open": 59071.6, "high": 59087.6, "low": 58999.8, "close": 59013.5, "volume_btc": 471.283, "taker_buy_btc": 181.388, "delta_btc": -108.507, "closed": true},
      {"open_time_kst": "2026-11-29 21:05", "open": 59013.4, "high": 59149.9, "low": 59013.4, "close": 59130.1, "volume_btc": 477.617, "taker_buy_btc": 298.509, "delta_btc": 119.401, "closed": true},
      {"open_time_kst": "2026-11-29 21:10", "open": 59130.0, "high": 59157.8, "low": 59004.8, "close": 59010.9, "volume_btc": 572.206, "taker_buy_btc": 215.127, "delta_btc": -141.952, "closed": true},
@@ -767,23 +751,35 @@
      {"open_time_kst": "2026-11-29 21:45", "open": 58809.1, "high": 58920.0, "low": 58742.3, "close": 58910.1, "volume_btc": 448.71, "taker_buy_btc": 263.209, "delta_btc": 77.708, "closed": true},
      {"open_time_kst": "2026-11-29 21:50", "open": 58910.1, "high": 58932.0, "low": 58822.7, "close": 58903.8, "volume_btc": 402.477, "taker_buy_btc": 217.064, "delta_btc": 31.651, "closed": true},
      {"open_time_kst": "2026-11-29 21:55", "open": 58903.8, "high": 58952.0, "low": 58887.2, "close": 58936.1, "volume_btc": 256.177, "taker_buy_btc": 161.818, "delta_btc": 67.459, "closed": true},
-     {"open_time_kst": "2026-11-29 22:00", "open": 58936.1, "high": 58967.7, "low": 58921.6, "close": 58955.0, "volume_btc": 96.32, "taker_buy_btc": 70.176, "delta_btc": 44.032, "closed": false}
+     {"open_time_kst": "2026-11-29 22:00", "open": 58936.1, "high": 59021.6, "low": 58921.6, "close": 58950.0, "volume_btc": 608.03, "taker_buy_btc": 318.488, "delta_btc": 28.946, "closed": true},
+     {"open_time_kst": "2026-11-29 22:05", "open": 58950.1, "high": 58955.8, "low": 58898.0, "close": 58919.9, "volume_btc": 277.472, "taker_buy_btc": 93.159, "delta_btc": -91.154, "closed": true},
+     {"open_time_kst": "2026-11-29 22:10", "open": 58920.0, "high": 58924.1, "low": 58833.7, "close": 58870.7, "volume_btc": 283.3, "taker_buy_btc": 107.261, "delta_btc": -68.778, "closed": true},
+     {"open_time_kst": "2026-11-29 22:15", "open": 58870.7, "high": 59000.0, "low": 58860.6, "close": 58950.7, "volume_btc": 235.33, "taker_buy_btc": 137.745, "delta_btc": 40.16, "closed": true},
+     {"open_time_kst": "2026-11-29 22:20", "open": 58950.7, "high": 59978.8, "low": 58942.5, "close": 59772.3, "volume_btc": 8127.187, "taker_buy_btc": 4848.962, "delta_btc": 1570.737, "closed": true},
+     {"open_time_kst": "2026-11-29 22:25", "open": 59772.2, "high": 60033.0, "low": 59625.0, "close": 59782.2, "volume_btc": 4934.873, "taker_buy_btc": 2457.46, "delta_btc": -19.953, "closed": true},
+     {"open_time_kst": "2026-11-29 22:30", "open": 59782.2, "high": 60088.9, "low": 59723.9, "close": 59740.0, "volume_btc": 3436.037, "taker_buy_btc": 1693.805, "delta_btc": -48.427, "closed": true},
+     {"open_time_kst": "2026-11-29 22:35", "open": 59740.0, "high": 59740.0, "low": 59568.0, "close": 59616.1, "volume_btc": 1480.774, "taker_buy_btc": 532.085, "delta_btc": -416.604, "closed": true},
+     {"open_time_kst": "2026-11-29 22:40", "open": 59616.0, "high": 59644.5, "low": 59518.9, "close": 59545.5, "volume_btc": 1203.882, "taker_buy_btc": 492.332, "delta_btc": -219.218, "closed": true},
+     {"open_time_kst": "2026-11-29 22:45", "open": 59545.5, "high": 59572.9, "low": 59366.4, "close": 59425.3, "volume_btc": 1570.241, "taker_buy_btc": 661.203, "delta_btc": -247.835, "closed": true},
+     {"open_time_kst": "2026-11-29 22:50", "open": 59425.3, "high": 59656.0, "low": 59419.1, "close": 59651.7, "volume_btc": 1194.506, "taker_buy_btc": 754.596, "delta_btc": 314.686, "closed": true},
+     {"open_time_kst": "2026-11-29 22:55", "open": 59651.7, "high": 59688.0, "low": 59582.7, "close": 59651.0, "volume_btc": 499.131, "taker_buy_btc": 257.498, "delta_btc": 15.865, "closed": true},
+     {"open_time_kst": "2026-11-29 23:00", "open": 59651.1, "high": 59664.7, "low": 59590.8, "close": 59623.5, "volume_btc": 94.651, "taker_buy_btc": 37.543, "delta_btc": -19.565, "closed": false}
     ]
    },
    "15m": {
     "closed_candles_used": 499,
-    "last_closed": {"open_time_kst": "2026-11-29 21:45", "open": 58809.1, "high": 58952.0, "low": 58742.3, "close": 58936.1, "volume_btc": 1107.364, "delta_btc": 176.818},
+    "last_closed": {"open_time_kst": "2026-11-29 22:45", "open": 59545.5, "high": 59688.0, "low": 59366.4, "close": 59651.0, "volume_btc": 3263.878, "delta_btc": 82.716},
     "trend": "혼조",
-    "ema20": 58876.2,
-    "ema50": 59040.3,
-    "ema200": 59535.1,
-    "rsi14": 50.6,
-    "rsi14_3bars_ago": 53.2,
-    "adx14": 27.7,
-    "atr14": 215.6,
-    "atr14_pct": 0.366,
-    "volume_ratio_20": 0.44,
-    "cvd_last_12_bars_btc": -51.5,
+    "ema20": 59077.9,
+    "ema50": 59104.3,
+    "ema200": 59531.2,
+    "rsi14": 64.5,
+    "rsi14_3bars_ago": 48.2,
+    "adx14": 28.1,
+    "atr14": 304.0,
+    "atr14_pct": 0.51,
+    "volume_ratio_20": 1.16,
+    "cvd_last_12_bars_btc": 997.0,
     "swings": {
      "highs": [
       {"time_kst": "2026-11-29 14:45", "price": 59603.7},
@@ -791,18 +787,14 @@
       {"time_kst": "2026-11-29 20:30", "price": 59183.4}
      ],
      "lows": [
-      {"time_kst": "2026-11-29 12:45", "price": 59218.0},
       {"time_kst": "2026-11-29 17:15", "price": 58369.0},
-      {"time_kst": "2026-11-29 19:15", "price": 58200.1}
+      {"time_kst": "2026-11-29 19:15", "price": 58200.1},
+      {"time_kst": "2026-11-29 21:30", "price": 58678.4}
      ]
     },
-    "current": {"open_time_kst": "2026-11-29 22:00", "high": 58967.7, "low": 58921.6, "close": 58955.0, "volume_btc": 96.32, "delta_btc": 44.032},
-    "short_setup": {"evaluable": true, "triggered": false, "candle_open_kst": "2026-11-29 21:30", "bars_back": 2, "volume_ratio_20": 0.98, "price_change_pct": -0.095, "oi_change_pct": 0.2283},
+    "current": {"open_time_kst": "2026-11-29 23:00", "high": 59664.7, "low": 59590.8, "close": 59623.5, "volume_btc": 91.591, "delta_btc": -18.625},
+    "short_setup": {"evaluable": true, "triggered": false, "candle_open_kst": "2026-11-29 22:30", "bars_back": 2, "volume_ratio_20": 2.29, "price_change_pct": -0.396, "oi_change_pct": -0.2993},
     "candles": [
-     {"open_time_kst": "2026-11-29 16:00", "open": 59440.5, "high": 59488.0, "low": 59378.1, "close": 59484.8, "volume_btc": 417.321, "taker_buy_btc": 225.037, "delta_btc": 32.753, "closed": true},
-     {"open_time_kst": "2026-11-29 16:15", "open": 59484.8, "high": 59559.7, "low": 59457.0, "close": 59543.9, "volume_btc": 390.166, "taker_buy_btc": 184.927, "delta_btc": -20.312, "closed": true},
-     {"open_time_kst": "2026-11-29 16:30", "open": 59544.0, "high": 59623.0, "low": 59485.4, "close": 59485.4, "volume_btc": 916.993, "taker_buy_btc": 525.708, "delta_btc": 134.423, "closed": true},
-     {"open_time_kst": "2026-11-29 16:45", "open": 59485.4, "high": 59485.5, "low": 59310.0, "close": 59348.1, "volume_btc": 1346.361, "taker_buy_btc": 655.816, "delta_btc": -34.729, "closed": true},
      {"open_time_kst": "2026-11-29 17:00", "open": 59348.1, "high": 59348.1, "low": 59244.6, "close": 59293.2, "volume_btc": 1225.185, "taker_buy_btc": 655.826, "delta_btc": 86.467, "closed": true},
      {"open_time_kst": "2026-11-29 17:15", "open": 59293.1, "high": 59304.1, "low": 58369.0, "close": 58802.6, "volume_btc": 10252.664, "taker_buy_btc": 4066.089, "delta_btc": -2120.486, "closed": true},
      {"open_time_kst": "2026-11-29 17:30", "open": 58802.7, "high": 58910.0, "low": 58625.1, "close": 58766.2, "volume_btc": 3040.012, "taker_buy_btc": 1643.904, "delta_btc": 247.796, "closed": true},
@@ -823,23 +815,27 @@
      {"open_time_kst": "2026-11-29 21:15", "open": 59010.9, "high": 59036.8, "low": 58738.6, "close": 58864.7, "volume_btc": 2407.947, "taker_buy_btc": 870.378, "delta_btc": -667.191, "closed": true},
      {"open_time_kst": "2026-11-29 21:30", "open": 58864.8, "high": 58955.2, "low": 58678.4, "close": 58809.1, "volume_btc": 2414.319, "taker_buy_btc": 1207.128, "delta_btc": -0.063, "closed": true},
      {"open_time_kst": "2026-11-29 21:45", "open": 58809.1, "high": 58952.0, "low": 58742.3, "close": 58936.1, "volume_btc": 1107.364, "taker_buy_btc": 642.091, "delta_btc": 176.818, "closed": true},
-     {"open_time_kst": "2026-11-29 22:00", "open": 58936.1, "high": 58967.7, "low": 58921.6, "close": 58955.0, "volume_btc": 96.32, "taker_buy_btc": 70.176, "delta_btc": 44.032, "closed": false}
+     {"open_time_kst": "2026-11-29 22:00", "open": 58936.1, "high": 59021.6, "low": 58833.7, "close": 58870.7, "volume_btc": 1168.802, "taker_buy_btc": 518.908, "delta_btc": -130.986, "closed": true},
+     {"open_time_kst": "2026-11-29 22:15", "open": 58870.7, "high": 60033.0, "low": 58860.6, "close": 59782.2, "volume_btc": 13297.39, "taker_buy_btc": 7444.167, "delta_btc": 1590.944, "closed": true},
+     {"open_time_kst": "2026-11-29 22:30", "open": 59782.2, "high": 60088.9, "low": 59518.9, "close": 59545.5, "volume_btc": 6120.693, "taker_buy_btc": 2718.222, "delta_btc": -684.249, "closed": true},
+     {"open_time_kst": "2026-11-29 22:45", "open": 59545.5, "high": 59688.0, "low": 59366.4, "close": 59651.0, "volume_btc": 3263.878, "taker_buy_btc": 1673.297, "delta_btc": 82.716, "closed": true},
+     {"open_time_kst": "2026-11-29 23:00", "open": 59651.1, "high": 59664.7, "low": 59590.8, "close": 59623.5, "volume_btc": 91.591, "taker_buy_btc": 36.483, "delta_btc": -18.625, "closed": false}
     ]
    },
    "1h": {
     "closed_candles_used": 249,
-    "last_closed": {"open_time_kst": "2026-11-29 21:00", "open": 59071.6, "high": 59157.8, "low": 58678.4, "close": 58936.1, "volume_btc": 7450.736, "delta_btc": -621.494},
-    "trend": "하락",
-    "ema20": 59165.3,
-    "ema50": 59545.2,
-    "ema200": 60175.9,
-    "rsi14": 42.7,
-    "rsi14_3bars_ago": 30.1,
-    "adx14": 32.7,
-    "atr14": 368.4,
-    "atr14_pct": 0.625,
-    "volume_ratio_20": 1.89,
-    "cvd_last_12_bars_btc": -796.6,
+    "last_closed": {"open_time_kst": "2026-11-29 22:00", "open": 58936.1, "high": 60088.9, "low": 58833.7, "close": 59651.0, "volume_btc": 23850.763, "delta_btc": 858.425},
+    "trend": "혼조",
+    "ema20": 59211.6,
+    "ema50": 59549.3,
+    "ema200": 60158.6,
+    "rsi14": 56.4,
+    "rsi14_3bars_ago": 28.2,
+    "adx14": 31.3,
+    "atr14": 431.8,
+    "atr14_pct": 0.724,
+    "volume_ratio_20": 5.77,
+    "cvd_last_12_bars_btc": 30.9,
     "swings": {
      "highs": [
       {"time_kst": "2026-11-29 02:00", "price": 59682.5},
@@ -847,13 +843,13 @@
       {"time_kst": "2026-11-29 16:00", "price": 59623.0}
      ],
      "lows": [
-      {"time_kst": "2026-11-28 22:00", "price": 58900.3},
       {"time_kst": "2026-11-29 06:00", "price": 59121.0},
-      {"time_kst": "2026-11-29 10:00", "price": 59105.6}
+      {"time_kst": "2026-11-29 10:00", "price": 59105.6},
+      {"time_kst": "2026-11-29 19:00", "price": 58200.1}
      ]
     },
-    "current": {"open_time_kst": "2026-11-29 22:00", "high": 58967.7, "low": 58921.6, "close": 58962.3, "volume_btc": 98.721, "delta_btc": 45.249},
-    "short_setup": {"evaluable": true, "triggered": false, "candle_open_kst": "2026-11-29 21:00", "bars_back": 1, "volume_ratio_20": 1.89, "price_change_pct": -0.229, "oi_change_pct": 0.2895}
+    "current": {"open_time_kst": "2026-11-29 23:00", "high": 59664.7, "low": 59590.8, "close": 59623.5, "volume_btc": 91.591, "delta_btc": -18.625},
+    "short_setup": {"evaluable": true, "triggered": true, "candle_open_kst": "2026-11-29 22:00", "bars_back": 1, "volume_ratio_20": 5.77, "price_change_pct": 1.213, "oi_change_pct": -1.7647}
    },
    "4h": {
     "closed_candles_used": 249,
@@ -881,7 +877,7 @@
       {"time_kst": "2026-11-28 21:00", "price": 58900.3}
      ]
     },
-    "current": {"open_time_kst": "2026-11-29 21:00", "high": 59157.8, "low": 58678.4, "close": 58955.0, "volume_btc": 7547.056, "delta_btc": -577.462},
+    "current": {"open_time_kst": "2026-11-29 21:00", "high": 60088.9, "low": 58678.4, "close": 59623.4, "volume_btc": 31392.231, "delta_btc": 218.123},
     "short_setup": {"evaluable": true, "triggered": false, "candle_open_kst": "2026-11-29 17:00", "bars_back": 1, "volume_ratio_20": 1.8, "price_change_pct": -0.466, "oi_change_pct": 1.2714}
    },
    "1d": {
@@ -910,7 +906,7 @@
       {"time_kst": "2026-11-25 09:00", "price": 57256.5}
      ]
     },
-    "current": {"open_time_kst": "2026-11-29 09:00", "high": 59623.0, "low": 58200.1, "close": 58962.3, "volume_btc": 69151.617, "delta_btc": -856.891},
+    "current": {"open_time_kst": "2026-11-29 09:00", "high": 60088.9, "low": 58200.1, "close": 59623.4, "volume_btc": 92998.509, "delta_btc": -63.155},
     "candles": [
      {"open_time_kst": "2026-10-30 09:00", "open": 77962.6, "high": 78776.5, "low": 76270.0, "close": 77312.6, "volume_btc": 241630.823, "taker_buy_btc": 117172.624, "delta_btc": -7285.575, "closed": true},
      {"open_time_kst": "2026-10-31 09:00", "open": 77312.5, "high": 77753.3, "low": 77060.0, "close": 77522.6, "volume_btc": 51187.09, "taker_buy_btc": 25481.652, "delta_btc": -223.786, "closed": true},
@@ -942,7 +938,7 @@
      {"open_time_kst": "2026-11-26 09:00", "open": 60430.0, "high": 61603.3, "low": 59877.6, "close": 60544.2, "volume_btc": 134244.348, "taker_buy_btc": 67517.879, "delta_btc": 791.41, "closed": true},
      {"open_time_kst": "2026-11-27 09:00", "open": 60544.1, "high": 62206.9, "low": 58750.0, "close": 59893.2, "volume_btc": 231272.389, "taker_buy_btc": 115592.155, "delta_btc": -88.079, "closed": true},
      {"open_time_kst": "2026-11-28 09:00", "open": 59893.1, "high": 60243.1, "low": 58900.3, "close": 59340.8, "volume_btc": 93731.981, "taker_buy_btc": 45703.097, "delta_btc": -2325.787, "closed": true},
-     {"open_time_kst": "2026-11-29 09:00", "open": 59340.8, "high": 59623.0, "low": 58200.1, "close": 58962.3, "volume_btc": 69151.617, "taker_buy_btc": 34147.363, "delta_btc": -856.891, "closed": false}
+     {"open_time_kst": "2026-11-29 09:00", "open": 59340.8, "high": 60088.9, "low": 58200.1, "close": 59623.4, "volume_btc": 92998.509, "taker_buy_btc": 46467.677, "delta_btc": -63.155, "closed": false}
     ]
    },
    "1w": {
@@ -971,7 +967,7 @@
       {"time_kst": "2026-09-14 09:00", "price": 74909.4}
      ]
     },
-    "current": {"open_time_kst": "2026-11-23 09:00", "high": 64572.8, "low": 57256.5, "close": 58962.4, "volume_btc": 1374299.304, "delta_btc": 3726.178},
+    "current": {"open_time_kst": "2026-11-23 09:00", "high": 64572.8, "low": 57256.5, "close": 59623.5, "volume_btc": 1398142.508, "delta_btc": 4520.3},
     "candles": [
      {"open_time_kst": "2026-08-31 09:00", "open": 77634.6, "high": 82282.8, "low": 76151.9, "close": 80301.1, "volume_btc": 966606.715, "taker_buy_btc": 481392.601, "delta_btc": -3821.513, "closed": true},
      {"open_time_kst": "2026-09-07 09:00", "open": 80301.0, "high": 80410.8, "low": 76000.3, "close": 76805.0, "volume_btc": 835848.366, "taker_buy_btc": 407427.369, "delta_btc": -20993.628, "closed": true},
@@ -985,21 +981,20 @@
      {"open_time_kst": "2026-11-02 09:00", "open": 78313.0, "high": 81188.0, "low": 73333.0, "close": 74823.5, "volume_btc": 1020368.233, "taker_buy_btc": 508862.573, "delta_btc": -2643.087, "closed": true},
      {"open_time_kst": "2026-11-09 09:00", "open": 74823.4, "high": 75575.0, "low": 61956.3, "close": 65309.8, "volume_btc": 1431464.178, "taker_buy_btc": 697190.95, "delta_btc": -37082.278, "closed": true},
      {"open_time_kst": "2026-11-16 09:00", "open": 65309.8, "high": 65679.2, "low": 55126.7, "close": 61236.9, "volume_btc": 1827368.923, "taker_buy_btc": 904587.078, "delta_btc": -18194.767, "closed": true},
-     {"open_time_kst": "2026-11-23 09:00", "open": 61236.9, "high": 64572.8, "low": 57256.5, "close": 58962.4, "volume_btc": 1374299.304, "taker_buy_btc": 689012.741, "delta_btc": 3726.178, "closed": false}
+     {"open_time_kst": "2026-11-23 09:00", "open": 61236.9, "high": 64572.8, "low": 57256.5, "close": 59623.5, "volume_btc": 1398142.508, "taker_buy_btc": 701331.404, "delta_btc": 4520.3, "closed": false}
     ]
    }
   },
   "patterns": {
    "short_setup": {
-    "5m": {"evaluable": true, "triggered": false, "candle_open_kst": "2026-11-29 21:50", "bars_back": 2, "volume_ratio_20": 0.54, "price_change_pct": -0.011, "oi_change_pct": 0.0456},
-    "15m": {"evaluable": true, "triggered": false, "candle_open_kst": "2026-11-29 21:30", "bars_back": 2, "volume_ratio_20": 0.98, "price_change_pct": -0.095, "oi_change_pct": 0.2283},
-    "1h": {"evaluable": true, "triggered": false, "candle_open_kst": "2026-11-29 21:00", "bars_back": 1, "volume_ratio_20": 1.89, "price_change_pct": -0.229, "oi_change_pct": 0.2895},
+    "5m": {"evaluable": true, "triggered": false, "candle_open_kst": "2026-11-29 22:50", "bars_back": 2, "volume_ratio_20": 0.83, "price_change_pct": 0.381, "oi_change_pct": 0.1152},
+    "15m": {"evaluable": true, "triggered": false, "candle_open_kst": "2026-11-29 22:30", "bars_back": 2, "volume_ratio_20": 2.29, "price_change_pct": -0.396, "oi_change_pct": -0.2993},
+    "1h": {"evaluable": true, "triggered": true, "candle_open_kst": "2026-11-29 22:00", "bars_back": 1, "volume_ratio_20": 5.77, "price_change_pct": 1.213, "oi_change_pct": -1.7647},
     "4h": {"evaluable": true, "triggered": false, "candle_open_kst": "2026-11-29 17:00", "bars_back": 1, "volume_ratio_20": 1.8, "price_change_pct": -0.466, "oi_change_pct": 1.2714}
    },
    "short_setup_rule": "volume_ratio_20>=2.0 & 종가>시가 & 같은 봉 Binance OI 감소"
   },
   "premium_index_1h": [
-   ["2026-11-28 22:00", -0.0472],
    ["2026-11-28 23:00", -0.0586],
    ["2026-11-29 00:00", -0.0616],
    ["2026-11-29 01:00", -0.0592],
@@ -1023,18 +1018,18 @@
    ["2026-11-29 19:00", -0.0474],
    ["2026-11-29 20:00", -0.0499],
    ["2026-11-29 21:00", -0.0486],
-   ["2026-11-29 22:00", -0.0443]
+   ["2026-11-29 22:00", -0.0229],
+   ["2026-11-29 23:00", -0.0133]
   ],
   "basis_quarter": {
    "contract": "CURRENT_QUARTER",
-   "time_kst": "2026-11-29 21:00:00",
-   "futures_price": 59240.3,
-   "index_price": 59095.4,
-   "basis": 144.9,
-   "basis_rate_pct": 0.25,
-   "annualized_pct": 3.53,
+   "time_kst": "2026-11-29 22:00:00",
+   "futures_price": 59127.0,
+   "index_price": 58961.36,
+   "basis": 165.64,
+   "basis_rate_pct": 0.28,
+   "annualized_pct": 3.96,
    "series_24h": [
-    ["2026-11-28 22:00", 0.35],
     ["2026-11-28 23:00", 0.39],
     ["2026-11-29 00:00", 0.3],
     ["2026-11-29 01:00", 0.26],
@@ -1057,22 +1052,22 @@
     ["2026-11-29 18:00", 0.25],
     ["2026-11-29 19:00", 0.29],
     ["2026-11-29 20:00", 0.3],
-    ["2026-11-29 21:00", 0.25]
+    ["2026-11-29 21:00", 0.25],
+    ["2026-11-29 22:00", 0.28]
    ]
   },
   "orderbook": {
-   "time_kst": "2026-11-29 22:01:07",
-   "mid": 58967.75,
+   "time_kst": "2026-11-29 23:01:06",
+   "mid": 59623.45,
    "spread_bps": 0.017,
-   "covered_pct": {"bid": 0.221, "ask": 0.212},
+   "covered_pct": {"bid": 0.226, "ask": 0.216},
    "depth": {
-    "0.02%": {"bid_btc": 28.48, "ask_btc": 9.02, "imbalance": 0.519},
-    "0.05%": {"bid_btc": 110.58, "ask_btc": 86.99, "imbalance": 0.119},
-    "0.1%": {"bid_btc": 191.62, "ask_btc": 235.32, "imbalance": -0.102}
+    "0.02%": {"bid_btc": 24.98, "ask_btc": 18.23, "imbalance": 0.156},
+    "0.05%": {"bid_btc": 96.05, "ask_btc": 84.73, "imbalance": 0.063},
+    "0.1%": {"bid_btc": 196.31, "ask_btc": 175.53, "imbalance": 0.056}
    }
   },
   "candles_1h": [
-   {"open_time_kst": "2026-11-27 22:00", "open": 61607.6, "high": 61607.6, "low": 61272.3, "close": 61434.2, "volume_btc": 6676.108, "taker_buy_btc": 3161.433, "delta_btc": -353.242, "closed": true},
    {"open_time_kst": "2026-11-27 23:00", "open": 61434.2, "high": 61494.9, "low": 59053.8, "close": 59179.0, "volume_btc": 46826.63, "taker_buy_btc": 21813.66, "delta_btc": -3199.31, "closed": true},
    {"open_time_kst": "2026-11-28 00:00", "open": 59178.0, "high": 60224.7, "low": 58750.0, "close": 60078.0, "volume_btc": 39015.595, "taker_buy_btc": 20270.542, "delta_btc": 1525.489, "closed": true},
    {"open_time_kst": "2026-11-28 01:00", "open": 60078.0, "high": 60537.0, "low": 59770.1, "close": 59930.0, "volume_btc": 15232.178, "taker_buy_btc": 7242.717, "delta_btc": -746.744, "closed": true},
@@ -1120,7 +1115,8 @@
    {"open_time_kst": "2026-11-29 19:00", "open": 58614.5, "high": 58624.2, "low": 58200.1, "close": 58485.1, "volume_btc": 8043.056, "taker_buy_btc": 3926.514, "delta_btc": -190.028, "closed": true},
    {"open_time_kst": "2026-11-29 20:00", "open": 58485.0, "high": 59183.4, "low": 58464.0, "close": 59071.6, "volume_btc": 11347.044, "taker_buy_btc": 6053.553, "delta_btc": 760.062, "closed": true},
    {"open_time_kst": "2026-11-29 21:00", "open": 59071.6, "high": 59157.8, "low": 58678.4, "close": 58936.1, "volume_btc": 7450.736, "taker_buy_btc": 3414.621, "delta_btc": -621.494, "closed": true},
-   {"open_time_kst": "2026-11-29 22:00", "open": 58936.1, "high": 58967.7, "low": 58921.6, "close": 58962.3, "volume_btc": 98.721, "taker_buy_btc": 71.985, "delta_btc": 45.249, "closed": false}
+   {"open_time_kst": "2026-11-29 22:00", "open": 58936.1, "high": 60088.9, "low": 58833.7, "close": 59651.0, "volume_btc": 23850.763, "taker_buy_btc": 12354.594, "delta_btc": 858.425, "closed": true},
+   {"open_time_kst": "2026-11-29 23:00", "open": 59651.1, "high": 59664.7, "low": 59590.8, "close": 59623.5, "volume_btc": 91.591, "taker_buy_btc": 36.483, "delta_btc": -18.625, "closed": false}
   ],
   "candles_4h": [
    {"open_time_kst": "2026-11-22 21:00", "open": 61036.1, "high": 61647.9, "low": 60428.7, "close": 60863.3, "volume_btc": 37425.059, "taker_buy_btc": 18878.745, "delta_btc": 332.431, "closed": true},
@@ -1165,26 +1161,25 @@
    {"open_time_kst": "2026-11-29 09:00", "open": 59340.8, "high": 59408.0, "low": 59105.6, "close": 59269.9, "volume_btc": 7765.1, "taker_buy_btc": 3877.11, "delta_btc": -10.88, "closed": true},
    {"open_time_kst": "2026-11-29 13:00", "open": 59270.0, "high": 59623.0, "low": 59236.0, "close": 59348.1, "volume_btc": 10921.484, "taker_buy_btc": 6041.928, "delta_btc": 1162.372, "closed": true},
    {"open_time_kst": "2026-11-29 17:00", "open": 59348.1, "high": 59348.1, "low": 58200.1, "close": 59071.6, "volume_btc": 42915.576, "taker_buy_btc": 20741.719, "delta_btc": -1432.138, "closed": true},
-   {"open_time_kst": "2026-11-29 21:00", "open": 59071.6, "high": 59157.8, "low": 58678.4, "close": 58955.0, "volume_btc": 7547.056, "taker_buy_btc": 3484.797, "delta_btc": -577.462, "closed": false}
+   {"open_time_kst": "2026-11-29 21:00", "open": 59071.6, "high": 60088.9, "low": 58678.4, "close": 59623.4, "volume_btc": 31392.231, "taker_buy_btc": 15805.177, "delta_btc": 218.123, "closed": false}
   ]
  },
  "binance_spot": {
   "market": "Binance BTCUSDT 현물",
   "price_unit": "USDT",
-  "last": 58989.07,
-  "perp_vs_spot_pct": -0.0525,
+  "last": 59648.58,
+  "perp_vs_spot_pct": -0.042,
   "flow": {
-   "last_1h": {"closed_candles": 1, "from_kst": "2026-11-29 21:00", "to_kst": "2026-11-29 22:00", "delta_btc": -179.2, "taker_buy_ratio": 0.4064, "volume_btc": 956.84},
-   "last_4h": {"closed_candles": 4, "from_kst": "2026-11-29 18:00", "to_kst": "2026-11-29 22:00", "delta_btc": 113.9, "taker_buy_ratio": 0.5165, "volume_btc": 3454.9},
-   "last_24h": {"closed_candles": 24, "from_kst": "2026-11-28 22:00", "to_kst": "2026-11-29 22:00", "delta_btc": -223.6, "taker_buy_ratio": 0.4903, "volume_btc": 11559.68},
-   "current_partial": {"open_time_kst": "2026-11-29 22:00", "minutes_elapsed": 1, "delta_btc": 4.12, "taker_buy_ratio": 0.7037, "volume_btc": 10.11}
+   "last_1h": {"closed_candles": 1, "from_kst": "2026-11-29 22:00", "to_kst": "2026-11-29 23:00", "delta_btc": -24.91, "taker_buy_ratio": 0.4943, "volume_btc": 2175.64},
+   "last_4h": {"closed_candles": 4, "from_kst": "2026-11-29 19:00", "to_kst": "2026-11-29 23:00", "delta_btc": -17.91, "taker_buy_ratio": 0.4981, "volume_btc": 4832.98},
+   "last_24h": {"closed_candles": 24, "from_kst": "2026-11-28 23:00", "to_kst": "2026-11-29 23:00", "delta_btc": -188.92, "taker_buy_ratio": 0.4928, "volume_btc": 13169.35},
+   "current_partial": {"open_time_kst": "2026-11-29 23:00", "minutes_elapsed": 1, "delta_btc": 1.48, "taker_buy_ratio": 0.5613, "volume_btc": 12.09}
   },
   "flow_bars": {
    "4h_x4": {"from_kst": "2026-11-29 05:00", "to_kst": "2026-11-29 21:00", "taker_buy_ratio": 0.4996, "delta_btc": -6.46},
    "1d_x4": {"from_kst": "2026-11-25 09:00", "to_kst": "2026-11-29 09:00", "taker_buy_ratio": 0.5058, "delta_btc": 858.72}
   },
   "candles_1h": [
-   {"open_time_kst": "2026-11-28 22:00", "open": 59204.38, "high": 59367.24, "low": 58934.56, "close": 59102.18, "volume_btc": 565.968, "taker_buy_btc": 253.188, "delta_btc": -59.592, "closed": true},
    {"open_time_kst": "2026-11-28 23:00", "open": 59102.19, "high": 59450.0, "low": 59092.93, "close": 59320.29, "volume_btc": 376.611, "taker_buy_btc": 196.26, "delta_btc": 15.908, "closed": true},
    {"open_time_kst": "2026-11-29 00:00", "open": 59320.28, "high": 59574.0, "low": 59220.72, "close": 59496.72, "volume_btc": 464.812, "taker_buy_btc": 297.68, "delta_btc": 130.548, "closed": true},
    {"open_time_kst": "2026-11-29 01:00", "open": 59496.71, "high": 59688.07, "low": 59387.61, "close": 59588.28, "volume_btc": 378.487, "taker_buy_btc": 169.503, "delta_btc": -39.482, "closed": true},
@@ -1208,18 +1203,19 @@
    {"open_time_kst": "2026-11-29 19:00", "open": 58644.55, "high": 58654.8, "low": 58237.0, "close": 58513.88, "volume_btc": 772.899, "taker_buy_btc": 366.919, "delta_btc": -39.06, "closed": true},
    {"open_time_kst": "2026-11-29 20:00", "open": 58513.87, "high": 59206.81, "low": 58495.82, "close": 59092.23, "volume_btc": 927.593, "taker_buy_btc": 576.425, "delta_btc": 225.257, "closed": true},
    {"open_time_kst": "2026-11-29 21:00", "open": 59092.23, "high": 59173.64, "low": 58700.02, "close": 58962.7, "volume_btc": 956.841, "taker_buy_btc": 388.823, "delta_btc": -179.195, "closed": true},
-   {"open_time_kst": "2026-11-29 22:00", "open": 58962.7, "high": 58989.45, "low": 58946.31, "close": 58989.07, "volume_btc": 10.112, "taker_buy_btc": 7.116, "delta_btc": 4.12, "closed": false}
+   {"open_time_kst": "2026-11-29 22:00", "open": 58962.7, "high": 60102.51, "low": 58862.0, "close": 59678.33, "volume_btc": 2175.645, "taker_buy_btc": 1075.367, "delta_btc": -24.911, "closed": true},
+   {"open_time_kst": "2026-11-29 23:00", "open": 59676.75, "high": 59684.33, "low": 59613.01, "close": 59648.58, "volume_btc": 12.088, "taker_buy_btc": 6.785, "delta_btc": 1.482, "closed": false}
   ]
  },
  "bybit": {
   "contract": "Bybit BTCUSDT USDT 무기한(linear)",
   "price_unit": "USDT",
   "oi_unit": "BTC",
-  "price": {"last": 58968.8, "mark": 58965.8, "index": 58988.22, "time_kst": "2026-11-29 22:01:06", "last_index_gap_pct": -0.0329, "change_24h_pct": -0.437, "high_24h": 59697.4, "low_24h": 58188.7},
+  "price": {"last": 59630.1, "mark": 59622.09, "index": 59648.42, "time_kst": "2026-11-29 23:01:06", "last_index_gap_pct": -0.0307, "change_24h_pct": 0.943, "high_24h": 60091.1, "low_24h": 58188.7},
   "funding": {
-   "predicted": {"rate_pct": 0.000346, "settles_at_kst": "2026-11-30 01:00:00"},
+   "predicted": {"rate_pct": 0.001821, "settles_at_kst": "2026-11-30 01:00:00"},
    "interval_hours": 8.0,
-   "predicted_8h_equiv_pct": 0.000346,
+   "predicted_8h_equiv_pct": 0.001821,
    "last_settled": [
     {"time_kst": "2026-11-29 17:00:00", "rate_pct": -0.000531},
     {"time_kst": "2026-11-29 09:00:00", "rate_pct": 0.002172},
@@ -1254,65 +1250,64 @@
    "settled_30d_pct": [0.004793, 0.01, 0.008551, 0.006457, 0.008099, 0.007473, 0.005148, 0.008032, 0.00959, 0.005216, 0.009346, 0.01, 0.01, 0.00747, 0.01, 0.006259, 0.01, 0.005932, 0.01, 0.01, 0.009052, -0.000402, 0.005699, 0.007609, 0.002339, 0.006287, 0.01, 0.01, 0.008594, 0.005204, 0.007544, 0.009118, 0.007322, 0.003249, 0.004137, 0.01, 0.009946, 0.005307, 0.005439, 0.005768, 0.005822, 0.01, -0.003258, 0.004596, 0.004687, 0.000819, 0.005206, 0.005963, -0.001788, -0.001239, 0.003289, 0.000433, 0.004993, 0.006723, 0.001298, 0.004982, 0.004624, 0.002212, 0.002297, 0.003334, 0.005425, 0.00335, 0.002556, -0.000369, 0.002875, -0.004217, -0.00354, -0.001056, -0.003097, 0.001246, -0.000414, -0.000161, 0.002046, 0.001903, 0.004098, -0.00034, 0.003371, 0.003905, 0.000255, 0.001318, 0.008956, 0.009936, 0.005406, 0.002676, 0.000832, 0.00092, 0.0046, 0.000645, -0.001516, 0.002172, -0.000531]
   },
   "open_interest": {
-   "live_btc": 70932.865,
-   "live_time_kst": "2026-11-29 22:01:06",
-   "history_reference": {"time_kst": "2026-11-29 22:00:00", "btc": 70967.222, "usd": null},
+   "live_btc": 70623.718,
+   "live_time_kst": "2026-11-29 23:01:06",
+   "history_reference": {"time_kst": "2026-11-29 23:00:00", "btc": 70614.91, "usd": null},
    "change": {
     "15m": {
-     "from_time_kst": "2026-11-29 21:45:00",
-     "to_time_kst": "2026-11-29 22:00:00",
+     "from_time_kst": "2026-11-29 22:45:00",
+     "to_time_kst": "2026-11-29 23:00:00",
      "span_minutes": 15,
-     "from_btc": 70977.846,
-     "to_btc": 70967.222,
-     "change_btc": -10.624,
-     "change_pct": -0.015,
-     "price_from": 58800.7,
-     "price_to": 58930.6,
-     "price_change_pct": 0.2209,
-     "combo": "가격↑·OI↓"
+     "from_btc": 70407.906,
+     "to_btc": 70614.91,
+     "change_btc": 207.004,
+     "change_pct": 0.294,
+     "price_from": 59547.1,
+     "price_to": 59651.0,
+     "price_change_pct": 0.1745,
+     "combo": "가격↑·OI↑"
     },
     "1h": {
-     "from_time_kst": "2026-11-29 21:00:00",
-     "to_time_kst": "2026-11-29 22:00:00",
+     "from_time_kst": "2026-11-29 22:00:00",
+     "to_time_kst": "2026-11-29 23:00:00",
      "span_minutes": 60,
-     "from_btc": 71422.202,
-     "to_btc": 70967.222,
-     "change_btc": -454.98,
-     "change_pct": -0.637,
-     "price_from": 59063.7,
-     "price_to": 58930.6,
-     "price_change_pct": -0.2253,
-     "combo": "가격↓·OI↓"
+     "from_btc": 70967.222,
+     "to_btc": 70614.91,
+     "change_btc": -352.312,
+     "change_pct": -0.4964,
+     "price_from": 58930.6,
+     "price_to": 59651.0,
+     "price_change_pct": 1.2225,
+     "combo": "가격↑·OI↓"
     },
     "4h": {
-     "from_time_kst": "2026-11-29 18:00:00",
-     "to_time_kst": "2026-11-29 22:00:00",
+     "from_time_kst": "2026-11-29 19:00:00",
+     "to_time_kst": "2026-11-29 23:00:00",
      "span_minutes": 240,
-     "from_btc": 71032.849,
-     "to_btc": 70967.222,
-     "change_btc": -65.627,
-     "change_pct": -0.0924,
-     "price_from": 58696.4,
-     "price_to": 58930.6,
-     "price_change_pct": 0.399,
+     "from_btc": 71352.141,
+     "to_btc": 70614.91,
+     "change_btc": -737.231,
+     "change_pct": -1.0332,
+     "price_from": 58609.9,
+     "price_to": 59651.0,
+     "price_change_pct": 1.7763,
      "combo": "가격↑·OI↓"
     },
     "24h": {
-     "from_time_kst": "2026-11-28 22:00:00",
-     "to_time_kst": "2026-11-29 22:00:00",
+     "from_time_kst": "2026-11-28 23:00:00",
+     "to_time_kst": "2026-11-29 23:00:00",
      "span_minutes": 1440,
-     "from_btc": 70307.631,
-     "to_btc": 70967.222,
-     "change_btc": 659.591,
-     "change_pct": 0.9381,
-     "price_from": 59175.2,
-     "price_to": 58930.6,
-     "price_change_pct": -0.4133,
-     "combo": "가격↓·OI↑"
+     "from_btc": 70320.467,
+     "to_btc": 70614.91,
+     "change_btc": 294.443,
+     "change_pct": 0.4187,
+     "price_from": 59073.2,
+     "price_to": 59651.0,
+     "price_change_pct": 0.9781,
+     "combo": "가격↑·OI↑"
     }
    },
    "series_1h": [
-    ["2026-11-28 23:00", 70320.5],
     ["2026-11-29 00:00", 70334.5],
     ["2026-11-29 01:00", 69963.1],
     ["2026-11-29 02:00", 69948.2],
@@ -1335,7 +1330,8 @@
     ["2026-11-29 19:00", 71352.1],
     ["2026-11-29 20:00", 71435.8],
     ["2026-11-29 21:00", 71422.2],
-    ["2026-11-29 22:00", 70967.2]
+    ["2026-11-29 22:00", 70967.2],
+    ["2026-11-29 23:00", 70614.9]
    ],
    "series_1d": [
     ["2026-10-31 09:00", 68555.6],
@@ -1374,12 +1370,11 @@
    "account": {
     "basis": "계정 수 기준",
     "period": "1h",
-    "time_kst": "2026-11-29 22:00:00",
-    "long_pct": 72.19,
-    "short_pct": 27.81,
-    "ratio": 2.5958,
+    "time_kst": "2026-11-29 23:00:00",
+    "long_pct": 73.35,
+    "short_pct": 26.65,
+    "ratio": 2.7523,
     "series_24h": [
-     ["2026-11-28 23:00", 2.5361, 71.72],
      ["2026-11-29 00:00", 2.5817, 72.08],
      ["2026-11-29 01:00", 2.6075, 72.28],
      ["2026-11-29 02:00", 2.6377, 72.51],
@@ -1402,7 +1397,8 @@
      ["2026-11-29 19:00", 2.655, 72.64],
      ["2026-11-29 20:00", 2.6403, 72.53],
      ["2026-11-29 21:00", 2.6483, 72.59],
-     ["2026-11-29 22:00", 2.5958, 72.19]
+     ["2026-11-29 22:00", 2.5958, 72.19],
+     ["2026-11-29 23:00", 2.7523, 73.35]
     ]
    }
   }
@@ -1411,11 +1407,11 @@
   "contract": "OKX BTC-USDT-SWAP USDT 무기한",
   "price_unit": "USDT",
   "oi_unit": "BTC",
-  "price": {"last": 58966.0, "last_time_kst": "2026-11-29 22:01:06", "mark": 58965.9, "index": 58989.7, "last_index_gap_pct": -0.0402, "change_24h_pct": -0.421, "high_24h": 59687.5, "low_24h": 58188.7},
+  "price": {"last": 59621.6, "last_time_kst": "2026-11-29 23:01:06", "mark": 59625.4, "index": 59649.1, "last_index_gap_pct": -0.0461, "change_24h_pct": 0.837, "high_24h": 60086.0, "low_24h": 58188.7},
   "funding": {
-   "predicted": {"rate_pct": -0.000187, "settles_at_kst": "2026-11-30 01:00:00"},
+   "predicted": {"rate_pct": 0.002525, "settles_at_kst": "2026-11-30 01:00:00"},
    "interval_hours": 8.0,
-   "predicted_8h_equiv_pct": -0.000187,
+   "predicted_8h_equiv_pct": 0.002525,
    "last_settled": [
     {"time_kst": "2026-11-29 17:00:00", "rate_pct": 0.000816},
     {"time_kst": "2026-11-29 09:00:00", "rate_pct": 0.005326},
@@ -1450,66 +1446,64 @@
    "settled_30d_pct": [0.005493, 0.01, 0.01, 0.01, 0.01, 0.01, 0.00679, 0.009548, 0.01, 0.008593, 0.01, 0.01, 0.01, 0.01, 0.01, 0.008755, 0.01, 0.007483, 0.01, 0.01, 0.002779, 0.002657, 0.004107, 0.006414, -0.000377, 0.006508, 0.00914, 0.003358, 0.00128, 0.0021, 0.009615, 0.005649, 0.004632, 0.01, 0.004841, 0.01, 0.009378, 0.004631, 0.006103, 0.009241, 0.007369, 0.01, -0.00642, 0.003817, 0.003939, -0.000947, 0.004654, -0.003787, -5e-05, 0.001178, -0.001304, -0.000485, 0.006149, 0.004489, 0.001425, -0.000698, -0.001089, 0.002392, 0.006348, -0.00098, -0.000553, -0.001786, -0.001562, -0.003533, 0.00384, -0.005947, -0.004639, 9.6e-05, -0.003769, 0.003405, 0.002278, 0.001516, -0.000495, 0.003252, 0.005387, 0.002219, 0.00251, 0.00555, 0.006298, 0.00384, 0.01, 0.006671, 0.004488, 0.000503, 0.004855, -5.7e-05, 0.005374, 0.003613, 0.004252, 0.005326, 0.000816]
   },
   "open_interest": {
-   "live_btc": 33229.771,
-   "live_time_kst": "2026-11-29 22:01:07",
-   "history_reference": {"time_kst": "2026-11-29 22:00:00", "btc": 33210.181, "usd": 1956863421.0},
+   "live_btc": 32474.953,
+   "live_time_kst": "2026-11-29 23:01:07",
+   "history_reference": {"time_kst": "2026-11-29 23:00:00", "btc": 32459.884, "usd": 1936556703.0},
    "change": {
     "15m": {
-     "from_time_kst": "2026-11-29 21:45:00",
-     "to_time_kst": "2026-11-29 22:00:00",
+     "from_time_kst": "2026-11-29 22:45:00",
+     "to_time_kst": "2026-11-29 23:00:00",
      "span_minutes": 15,
-     "from_btc": 33249.26,
-     "to_btc": 33210.181,
-     "change_btc": -39.079,
-     "change_pct": -0.1175,
-     "price_from": 58803.3,
-     "price_to": 58928.4,
-     "price_change_pct": 0.2127,
-     "combo": "가격↑·OI↓"
-    },
-    "1h": {
-     "from_time_kst": "2026-11-29 21:00:00",
-     "to_time_kst": "2026-11-29 22:00:00",
-     "span_minutes": 60,
-     "from_btc": 33187.149,
-     "to_btc": 33210.181,
-     "change_btc": 23.032,
-     "change_pct": 0.0694,
-     "price_from": 59061.0,
-     "price_to": 58928.4,
-     "price_change_pct": -0.2245,
-     "combo": "가격↓·OI↑"
-    },
-    "4h": {
-     "from_time_kst": "2026-11-29 18:00:00",
-     "to_time_kst": "2026-11-29 22:00:00",
-     "span_minutes": 240,
-     "from_btc": 32741.427,
-     "to_btc": 33210.181,
-     "change_btc": 468.754,
-     "change_pct": 1.4317,
-     "price_from": 58690.9,
-     "price_to": 58928.4,
-     "price_change_pct": 0.4047,
+     "from_btc": 32378.487,
+     "to_btc": 32459.884,
+     "change_btc": 81.398,
+     "change_pct": 0.2514,
+     "price_from": 59546.0,
+     "price_to": 59651.3,
+     "price_change_pct": 0.1768,
      "combo": "가격↑·OI↑"
     },
+    "1h": {
+     "from_time_kst": "2026-11-29 22:00:00",
+     "to_time_kst": "2026-11-29 23:00:00",
+     "span_minutes": 60,
+     "from_btc": 33244.659,
+     "to_btc": 32459.884,
+     "change_btc": -784.775,
+     "change_pct": -2.3606,
+     "price_from": 58928.4,
+     "price_to": 59651.3,
+     "price_change_pct": 1.2267,
+     "combo": "가격↑·OI↓"
+    },
+    "4h": {
+     "from_time_kst": "2026-11-29 19:00:00",
+     "to_time_kst": "2026-11-29 23:00:00",
+     "span_minutes": 240,
+     "from_btc": 32928.335,
+     "to_btc": 32459.884,
+     "change_btc": -468.451,
+     "change_pct": -1.4226,
+     "price_from": 58613.6,
+     "price_to": 59651.3,
+     "price_change_pct": 1.7704,
+     "combo": "가격↑·OI↓"
+    },
     "24h": {
-     "from_time_kst": "2026-11-28 22:00:00",
-     "to_time_kst": "2026-11-29 22:00:00",
+     "from_time_kst": "2026-11-28 23:00:00",
+     "to_time_kst": "2026-11-29 23:00:00",
      "span_minutes": 1440,
-     "from_btc": 32441.838,
-     "to_btc": 33210.181,
-     "change_btc": 768.343,
-     "change_pct": 2.3684,
-     "price_from": 59180.4,
-     "price_to": 58928.4,
-     "price_change_pct": -0.4258,
-     "combo": "가격↓·OI↑"
+     "from_btc": 32470.283,
+     "to_btc": 32459.884,
+     "change_btc": -10.399,
+     "change_pct": -0.032,
+     "price_from": 59076.0,
+     "price_to": 59651.3,
+     "price_change_pct": 0.9738,
+     "combo": "가격↑·OI↓"
     }
    },
    "series_1h": [
-    ["2026-11-28 22:00", 32441.8],
-    ["2026-11-28 23:00", 32470.3],
     ["2026-11-29 00:00", 32269.6],
     ["2026-11-29 01:00", 32298.4],
     ["2026-11-29 02:00", 32328.8],
@@ -1531,7 +1525,9 @@
     ["2026-11-29 18:00", 32915.1],
     ["2026-11-29 19:00", 33120.4],
     ["2026-11-29 20:00", 33171.3],
-    ["2026-11-29 21:00", 33248.8]
+    ["2026-11-29 21:00", 33210.2],
+    ["2026-11-29 22:00", 32454.7],
+    ["2026-11-29 23:00", 32459.9]
    ],
    "series_1d": [
     ["2026-10-31 01:00", 34176.6],
@@ -1563,19 +1559,18 @@
     ["2026-11-26 01:00", 32017.6],
     ["2026-11-27 01:00", 32099.5],
     ["2026-11-28 01:00", 32269.6],
-    ["2026-11-29 01:00", 33241.1]
+    ["2026-11-29 01:00", 32457.3]
    ]
   },
   "long_short": {
    "account": {
     "basis": "계정 수 기준",
     "period": "1h",
-    "time_kst": "2026-11-29 22:00:00",
-    "long_pct": 74.85,
-    "short_pct": 25.15,
-    "ratio": 2.9766,
+    "time_kst": "2026-11-29 23:00:00",
+    "long_pct": 75.81,
+    "short_pct": 24.19,
+    "ratio": 3.1345,
     "series_24h": [
-     ["2026-11-28 23:00", 2.9131, 74.45],
      ["2026-11-29 00:00", 2.9329, 74.57],
      ["2026-11-29 01:00", 2.9934, 74.96],
      ["2026-11-29 02:00", 2.9756, 74.85],
@@ -1598,19 +1593,19 @@
      ["2026-11-29 19:00", 3.0886, 75.54],
      ["2026-11-29 20:00", 3.1093, 75.67],
      ["2026-11-29 21:00", 2.9772, 74.86],
-     ["2026-11-29 22:00", 2.9766, 74.85]
+     ["2026-11-29 22:00", 3.1342, 75.81],
+     ["2026-11-29 23:00", 3.1345, 75.81]
     ]
    }
   }
  },
  "market_context": {
   "coinbase_premium": {
-   "coinbase_last_usd": 58931.56,
-   "binance_spot_last_usdt": 58989.07,
-   "premium_pct": -0.0975,
-   "time_kst": "2026-11-29 22:01:07",
+   "coinbase_last_usd": 59597.54,
+   "binance_spot_last_usdt": 59648.58,
+   "premium_pct": -0.0856,
+   "time_kst": "2026-11-29 23:01:07",
    "series_1h": [
-    ["2026-11-28 22:00", -0.0986],
     ["2026-11-28 23:00", -0.0959],
     ["2026-11-29 00:00", -0.0846],
     ["2026-11-29 01:00", -0.094],
@@ -1633,21 +1628,21 @@
     ["2026-11-29 18:00", -0.1047],
     ["2026-11-29 19:00", -0.1063],
     ["2026-11-29 20:00", -0.1078],
-    ["2026-11-29 21:00", -0.1189]
+    ["2026-11-29 21:00", -0.1161],
+    ["2026-11-29 22:00", -0.0907]
    ]
   },
   "coinbase_adjusted": {
    "basis": "USDT 보정, 완성 1시간봉 종가",
-   "last_hour_kst": "2026-11-29 21:00",
-   "usdt_usd": 0.99912,
-   "v1h_pct": -0.0309,
-   "avg4h_pct": -0.019,
-   "avg24h_pct": -0.0157,
-   "avg4h_24h_ago_pct": -0.014,
-   "avg4h_pct_30d": 15.3,
+   "last_hour_kst": "2026-11-29 22:00",
+   "usdt_usd": 0.99916,
+   "v1h_pct": -0.0067,
+   "avg4h_pct": -0.0165,
+   "avg24h_pct": -0.0152,
+   "avg4h_24h_ago_pct": -0.0129,
+   "avg4h_pct_30d": 18.8,
    "hours_used": 897,
    "series_1h": [
-    ["2026-11-28 22:00", -0.0136],
     ["2026-11-28 23:00", -0.0099],
     ["2026-11-29 00:00", -0.0046],
     ["2026-11-29 01:00", -0.0091],
@@ -1670,7 +1665,8 @@
     ["2026-11-29 18:00", -0.0127],
     ["2026-11-29 19:00", -0.0183],
     ["2026-11-29 20:00", -0.0138],
-    ["2026-11-29 21:00", -0.0309]
+    ["2026-11-29 21:00", -0.0271],
+    ["2026-11-29 22:00", -0.0067]
    ]
   },
   "fear_greed": {
@@ -1688,7 +1684,7 @@
     ["2026-11-29", 11]
    ]
   },
-  "dvol": {"value": 55.07, "time_kst": "2026-11-29 22:00:00", "value_24h_ago": 53.98, "change_24h": 1.09}
+  "dvol": {"value": 54.27, "time_kst": "2026-11-29 23:00:00", "value_24h_ago": 54.03, "change_24h": 0.24}
  },
  "errors": []
 }
